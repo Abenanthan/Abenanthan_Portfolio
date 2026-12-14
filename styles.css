@@ -1327,12 +1327,15 @@ body {
 
 /* ===== EVENTS & NETWORKING ===== */
 .events-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.5rem;
 }
 
 .event-card {
+  flex: 0 0 calc((100% - 3rem) / 3);
+  min-width: 0;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1383,26 +1386,6 @@ body {
   border: 2px solid #fff;
   border-radius: var(--radius-sm);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-}
-
-.event-terminal {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.75rem;
-  padding: 1.25rem;
-  background: #0c0c0e;
-  color: #e4e4e7;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-}
-
-.event-terminal-dim {
-  color: #a1a1aa;
-}
-
-.event-terminal-flag {
-  color: #10b981;
 }
 
 .event-body {
@@ -1480,14 +1463,14 @@ body {
 }
 
 @media (max-width: 968px) {
-  .events-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .event-card {
+    flex-basis: calc((100% - 1.5rem) / 2);
   }
 }
 
 @media (max-width: 640px) {
-  .events-grid {
-    grid-template-columns: 1fr;
+  .event-card {
+    flex-basis: 100%;
   }
 }
 
