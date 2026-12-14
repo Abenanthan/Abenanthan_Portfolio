@@ -18,7 +18,7 @@
       document.documentElement.setAttribute('data-mode', mode);
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=1.5">
+  <link rel="stylesheet" href="styles.css?v=1.6">
   <link rel="icon" href="favicon2.svg">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#09090b">
@@ -600,6 +600,74 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SignBridge -->
+      <div class="project-card" data-category="ai">
+        <div class="project-visual">
+          <div class="mockup-sign">
+            <div class="sign-header">
+              <span>SignBridge Recognizer</span>
+              <span>543 landmarks</span>
+            </div>
+            <div class="sign-frame">
+              <svg viewBox="0 0 200 200" role="img" aria-label="Hand landmark skeleton tracked from a webcam frame">
+                <path class="sign-bones" d="M100 185 L72 168 L52 145 L38 122 L26 104M100 185 L76 112 L68 78 L63 55 L59 34M76 112 L99 106 L99 68 L99 43 L99 20M99 106 L121 111 L127 76 L131 53 L134 32M121 111 L141 124 L155 99 L164 81 L172 64M100 185 L141 124" />
+                <g class="sign-joints">
+                  <circle cx="100" cy="185" r="4" />
+                  <circle cx="72" cy="168" r="4" />
+                  <circle cx="52" cy="145" r="4" />
+                  <circle cx="38" cy="122" r="4" />
+                  <circle cx="26" cy="104" r="4" />
+                  <circle cx="76" cy="112" r="4" />
+                  <circle cx="68" cy="78" r="4" />
+                  <circle cx="63" cy="55" r="4" />
+                  <circle cx="59" cy="34" r="4" />
+                  <circle cx="99" cy="106" r="4" />
+                  <circle cx="99" cy="68" r="4" />
+                  <circle cx="99" cy="43" r="4" />
+                  <circle cx="99" cy="20" r="4" />
+                  <circle cx="121" cy="111" r="4" />
+                  <circle cx="127" cy="76" r="4" />
+                  <circle cx="131" cy="53" r="4" />
+                  <circle cx="134" cy="32" r="4" />
+                  <circle cx="141" cy="124" r="4" />
+                  <circle cx="155" cy="99" r="4" />
+                  <circle cx="164" cy="81" r="4" />
+                  <circle cx="172" cy="64" r="4" />
+                </g>
+              </svg>
+            </div>
+            <div class="sign-glosses">
+              <span class="sign-gloss">MY</span>
+              <span class="sign-gloss">BROTHER</span>
+              <span class="sign-gloss">SICK</span>
+            </div>
+            <div class="sign-output">&rarr; My brother is sick.</div>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">PyTorch BiGRU-CTC</span>
+            <span class="project-tag">MediaPipe &amp; OpenCV</span>
+            <span class="project-tag">Streamlit</span>
+            <span class="project-tag">FastAPI &amp; React</span>
+          </div>
+          <h3 class="project-title">SignBridge &mdash; ASL Sign-to-Text</h3>
+          <p class="project-desc">
+            A team-built prototype for TechNova 2026 that turns continuous American Sign Language into English text.
+            Signer-normalised MediaPipe landmarks are decoded by a BiGRU-CTC model, reaching 21.0% word error rate on
+            1,000 constructed test sentences from three signers held out of training.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/Abenanthan/SignBridge-ASL-Sign-To-Text" target="_blank" class="project-link">View
+              Source Code &rarr;</a>
+            <button onclick="openProjectModal('signbridge')"
+              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
+              specs.txt</button>
           </div>
         </div>
       </div>
@@ -1476,7 +1544,8 @@
           '  * <span class="terminal-output highlight">BitVerity</span>     - ML-based keystroke & compilation code authenticity validator.',
           '  * <span class="terminal-output highlight">ToxiShield</span>    - NLP text moderation filter powered by custom LSTMs.',
           '  * <span class="terminal-output highlight">Road Inspector</span> - YOLOv8 computer vision model detecting road cracks.',
-          '  * <span class="terminal-output highlight">VibeUp</span>        - Dynamic CSS/JS audio player with reactive equalizer visualizer.'
+          '  * <span class="terminal-output highlight">VibeUp</span>        - Dynamic CSS/JS audio player with reactive equalizer visualizer.',
+          '  * <span class="terminal-output highlight">SignBridge</span>    - American Sign Language to English text with BiGRU-CTC.'
         ];
       } else if (cmdLower === 'tech-stack' || cmdLower === 'techstack' || cmdLower === 'skills') {
         outputLines = [
@@ -1541,7 +1610,8 @@
             'Highlighted Projects:',
             '  - BitVerity (AI Code Authenticity Verification Platform)',
             '  - ToxiShield (NLP LSTM Moderation Tool)',
-            '  - Road Inspector (YOLOv8 Computer Vision CV Model)'
+            '  - Road Inspector (YOLOv8 Computer Vision CV Model)',
+            '  - SignBridge (ASL Sign-to-Text Recognition)'
           ];
         } else if (file === 'tech-stack.sh') {
           outputLines = [
@@ -1756,6 +1826,46 @@ pip install tensorflow keras numpy gradio opencv-python
 
 # Run test server
 python app.py --port 7860`
+      },
+      signbridge: {
+        specs: `[SignBridge Project Specifications]
+=========================================
+Event          : TechNova 2026, PS-41 (team project)
+Input          : MediaPipe Holistic landmarks (543 points)
+Features       : Signer-normalised position + velocity
+Model          : Bidirectional GRU + CTC decoding (PyTorch)
+Output         : ASL glosses -> English text
+Interfaces     : Streamlit demo, React 19 + FastAPI dashboard
+Evaluation     : 21.0% WER, 1,000 constructed sentences`,
+        readme: `# SignBridge
+An American Sign Language recognition prototype that converts hand and upper-body landmark sequences into glosses and readable English text.
+
+## Features:
+- Continuous, **sentence-level** recognition from a webcam or uploaded video.
+- Sentence builder, confidence scores and rule-based gloss-to-English conversion.
+- Optional Tamil, Hindi and Telugu translation.
+
+## Word Error Rate (lower is better):
+- Sliding-window baseline: 175.8%
+- Baseline with smoothing: 96.2%
+- Model without signer normalisation: 24.6%
+- **SignBridge BiGRU-CTC: 21.0%**
+
+## Limitations:
+- Measured on constructed clips, so live webcam accuracy can differ.
+- Recognition is limited to the trained ASL vocabulary.`,
+        install: `# Clone the repository
+git clone https://github.com/Abenanthan/SignBridge-ASL-Sign-To-Text.git
+cd SignBridge-ASL-Sign-To-Text
+
+# Create the environment (Python 3.11 or 3.13)
+python -m venv .venv
+source .venv/bin/activate # or .venv\\Scripts\\activate on Windows
+pip install -r requirements.txt
+pip install fastapi uvicorn transformers opencv-python
+
+# Run the Streamlit demo
+streamlit run app/main.py`
       }
     };
 
@@ -1865,7 +1975,7 @@ python app.py --port 7860`
     const skillData = {
       0: {
         title: "LANGUAGES",
-        usage: "BitVerity, ToxiShield, Road Inspector, VibeUp",
+        usage: "BitVerity, ToxiShield, Road Inspector, VibeUp, SignBridge",
         skills: [
           { name: "Python", pct: 92 },
           { name: "Java", pct: 80 },
@@ -1876,7 +1986,7 @@ python app.py --port 7860`
       },
       1: {
         title: "AI & DATA SCIENCE",
-        usage: "ToxiShield, Urban Road Inspector, BitVerity",
+        usage: "ToxiShield, Urban Road Inspector, BitVerity, SignBridge",
         skills: [
           { name: "PyTorch", pct: 95 },
           { name: "TensorFlow", pct: 85 },

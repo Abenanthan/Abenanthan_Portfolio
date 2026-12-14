@@ -1187,6 +1187,89 @@ body {
   background: #ef4444;
 }
 
+/* SIGNBRIDGE MOCKUP */
+.mockup-sign {
+  width: 100%;
+  height: 100%;
+  background: #111;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1rem;
+  font-family: var(--font-mono);
+}
+
+.sign-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.sign-frame {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+}
+
+.sign-frame svg {
+  position: absolute;
+  inset: 6px;
+  width: calc(100% - 12px);
+  height: calc(100% - 12px);
+}
+
+.sign-bones {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.sign-joints {
+  fill: var(--success);
+  animation: sign-track 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes sign-track {
+  from {
+    opacity: 0.55;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sign-joints {
+    animation: none;
+  }
+}
+
+.sign-glosses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sign-gloss {
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+.sign-output {
+  font-size: 0.8rem;
+  color: var(--text-primary);
+}
+
 /* PROJECT CONTENT */
 .project-content {}
 
@@ -2505,6 +2588,10 @@ body.theme-nord {
     height: 210px;
   }
 
+  .mockup-sign {
+    height: 270px;
+  }
+
   .music-header,
   .music-track-info,
   .music-visualizer {
@@ -2967,7 +3054,8 @@ html[data-mode="light"] .project-visual {
 
 html[data-mode="light"] .mockup-music,
 html[data-mode="light"] .mockup-code,
-html[data-mode="light"] .mockup-nlp {
+html[data-mode="light"] .mockup-nlp,
+html[data-mode="light"] .mockup-sign {
   background: var(--surface);
   border-color: var(--border);
 }
