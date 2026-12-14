@@ -3389,48 +3389,6 @@ button {
   font-size: 0.9rem;
 }
 
-/* card without a photo: a quiet typographic panel instead */
-.event-media--badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  padding: 1.5rem;
-  text-align: center;
-  background:
-    radial-gradient(circle at 50% 38%, rgba(227, 160, 122, 0.2), transparent 62%),
-    var(--mock-bg);
-}
-
-.event-badge-icon {
-  display: inline-flex;
-  color: #e3a07a;
-  margin-bottom: 0.35rem;
-}
-
-.event-badge-icon svg {
-  width: 54px;
-  height: 54px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.event-badge-text {
-  font-family: var(--font-title);
-  font-size: 1.3rem;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.event-badge-sub {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
 /* ---------- Education ---------- */
 .education-section {
   display: flex;
@@ -4712,16 +4670,6 @@ html[data-mode="light"] .event-role.finalist {
   color: #9a3f12;
   border-color: rgba(154, 63, 18, 0.4);
   background: rgba(194, 65, 12, 0.08);
-}
-
-html[data-mode="light"] .event-badge-icon {
-  color: #9a3f12;
-}
-
-html[data-mode="light"] .event-media--badge {
-  background:
-    radial-gradient(circle at 50% 38%, rgba(194, 65, 12, 0.12), transparent 62%),
-    var(--mock-bg);
 }
 
 html[data-mode="light"] .event-card:hover {
