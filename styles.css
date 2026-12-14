@@ -1413,6 +1413,32 @@ body {
   color: var(--accent);
 }
 
+.event-role.winner {
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.1);
+  font-weight: 600;
+}
+
+.event-role.runner {
+  color: #cbd5e1;
+  border-color: rgba(203, 213, 225, 0.45);
+  background: rgba(203, 213, 225, 0.1);
+  font-weight: 600;
+}
+
+html[data-mode="light"] .event-role.winner {
+  color: #92400e;
+  border-color: rgba(180, 83, 9, 0.45);
+  background: rgba(245, 158, 11, 0.14);
+}
+
+html[data-mode="light"] .event-role.runner {
+  color: #334155;
+  border-color: rgba(51, 65, 85, 0.35);
+  background: rgba(100, 116, 139, 0.14);
+}
+
 .event-title {
   font-family: var(--font-title);
   font-size: 1.05rem;
