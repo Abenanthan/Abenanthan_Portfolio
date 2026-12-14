@@ -18,21 +18,22 @@
       document.documentElement.setAttribute('data-mode', mode);
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=1.9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=2.1">
   <link rel="icon" href="favicon2.svg">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#131312">
 
 </head>
 
 <body>
-  <div class="grid-bg"></div>
 
   <!-- NAVIGATION -->
   <header class="header" id="header">
     <nav class="nav">
       <a href="#" class="nav-logo">
-        <span class="nav-logo-icon"></span>
         Abenanthan P
       </a>
       <ul class="nav-links" id="navLinks">
@@ -71,26 +72,13 @@
   <section class="hero" id="hero">
     <div class="hero-grid">
       <div class="hero-text">
-        <div class="hero-badge">
-          <span class="hero-badge-dot"></span>
-          Available for Internships &amp; Roles
-        </div>
-        <h1 class="hero-title" style="color: #ffffff; line-height: 1.35;">
-          <span
-            style="font-size: calc(100% - 4px); font-weight: 800; color: #ffffff; display: block; margin-bottom: 0.75rem;">Hey
-            There,</span>
-          I'm <span style="margin-left: 0.35em;">Abenanthan P</span>
-        </h1>
-        <p class="hero-subtitle"
-          style="margin-bottom: 0.75rem; font-size: 0.95rem; font-weight: 500; color: #cbd5e1; letter-spacing: 0.02em;">
-          Aspiring Software Engineer • Turning Ideas Into Algorithms
-        </p>
-        <p class="hero-subtitle"
-          style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent); margin-bottom: 2.5rem; letter-spacing: 0.05em; text-transform: uppercase;">
-          Learn • Build • Repeat
-        </p>
+        <p class="hero-kicker">Computer Science &amp; Engineering &middot; Rajalakshmi Engineering College, Chennai</p>
+        <h1 class="hero-title">Abenanthan P</h1>
+        <p class="hero-subtitle">Aspiring software engineer, turning ideas into algorithms. I build Android apps,
+          machine learning pipelines and the backends that connect them.</p>
+        <p class="hero-status">Available for internships and roles</p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore Work</a>
+          <a href="#projects" class="btn btn-primary">View projects</a>
           <a href="https://github.com/Abenanthan" target="_blank" class="btn btn-secondary btn-github">
             <svg style="width:16px;height:16px;fill:currentColor" viewBox="0 0 24 24">
               <path
@@ -151,7 +139,7 @@
               <polyline points="4 17 10 11 4 5" />
               <line x1="12" y1="19" x2="20" y2="19" />
             </svg>
-            Dev Terminal
+            Terminal
           </button>
         </div>
 
@@ -159,9 +147,6 @@
         <div class="hero-panel-pane" id="paneProfile">
           <div class="hero-profile-photo">
             <img src="assets/images/abe-image.png" alt="Abenanthan P" class="hero-profile-img">
-            <div class="hero-profile-info">
-              <span class="hero-profile-name">Abenanthan P</span>
-            </div>
           </div>
         </div>
 
@@ -213,8 +198,7 @@
   <!-- ABOUT SECTION -->
   <section class="section" id="about">
     <div class="section-header">
-      <span class="section-tag">About Me</span>
-      <h2 class="section-title">Bridging Theory &amp; Systems</h2>
+      <h2 class="section-title">About</h2>
     </div>
     <div class="about-grid">
       <div class="about-content">
@@ -235,25 +219,37 @@
         </p>
       </div>
       <div class="quick-facts">
-        <div class="fact-card">
-          <div class="fact-icon">🏆</div>
-          <h3 class="fact-title">Innovative Project</h3>
-          <p class="fact-desc">Innovative Project of the Year award from the Institution Innovation Council.</p>
+        <div class="fact-card tone-gold">
+          <div class="fact-head">
+            <span class="fact-figure">1st</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+          </div>
+          <h3 class="fact-title">Innovative Project of the Year</h3>
+          <p class="fact-desc">Institution Innovation Council award, after 1st place in a design thinking contest.</p>
         </div>
-        <div class="fact-card">
-          <div class="fact-icon">🏅</div>
-          <h3 class="fact-title">Hackathon Finalist</h3>
-          <p class="fact-desc">Selected as national finalist in the SVCE Hackathon (AI recommendation system).</p>
+        <div class="fact-card tone-blue">
+          <div class="fact-head">
+            <span class="fact-figure">Finalist</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+          </div>
+          <h3 class="fact-title">National Level Hackathon</h3>
+          <p class="fact-desc">SVCE, presenting an AI-powered product recommendation system.</p>
         </div>
-        <div class="fact-card">
-          <div class="fact-icon">☁️</div>
-          <h3 class="fact-title">AWS Academy</h3>
-          <p class="fact-desc">Completed 60-Hour Cloud Architecting curriculum from AWS Academy.</p>
+        <div class="fact-card tone-orange">
+          <div class="fact-head">
+            <span class="fact-figure">60 h</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+          </div>
+          <h3 class="fact-title">AWS Academy Graduate</h3>
+          <p class="fact-desc">Completed the 60-hour Cloud Architecting curriculum.</p>
         </div>
-        <div class="fact-card">
-          <div class="fact-icon">⚡</div>
-          <h3 class="fact-title">97% NLP Accuracy</h3>
-          <p class="fact-desc">Achieved high accuracy on multiclass comments toxicity moderation.</p>
+        <div class="fact-card tone-green">
+          <div class="fact-head">
+            <span class="fact-figure">97%</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+          </div>
+          <h3 class="fact-title">NLP accuracy</h3>
+          <p class="fact-desc">Multiclass toxicity moderation in ToxiShield.</p>
         </div>
       </div>
     </div>
@@ -262,12 +258,10 @@
   <!-- EXPERIENCE SECTION -->
   <section class="section" id="experience">
     <div class="section-header">
-      <span class="section-tag">Professional History</span>
-      <h2 class="section-title">Practical Experience</h2>
+      <h2 class="section-title">Experience</h2>
     </div>
     <div class="timeline">
       <div class="timeline-item">
-        <div class="timeline-marker">💻</div>
         <div class="timeline-content">
           <div class="timeline-header-block">
             <div class="timeline-title-group">
@@ -304,7 +298,6 @@
       </div>
 
       <div class="timeline-item">
-        <div class="timeline-marker">📡</div>
         <div class="timeline-content">
           <div class="timeline-header-block">
             <div class="timeline-title-group">
@@ -335,7 +328,6 @@
       </div>
 
       <div class="timeline-item">
-        <div class="timeline-marker">🎨</div>
         <div class="timeline-content">
           <div class="timeline-header-block">
             <div class="timeline-title-group">
@@ -369,16 +361,15 @@
   <!-- PROJECTS SECTION -->
   <section class="section" id="projects">
     <div class="section-header">
-      <span class="section-tag">Featured Work</span>
-      <h2 class="section-title">Technical Projects</h2>
+      <h2 class="section-title">Projects</h2>
     </div>
 
-    <!-- Filter Buttons (Developer Theme) -->
+    <!-- Filters -->
     <div class="project-filters">
-      <button class="filter-btn active" id="btnFilterAll" onclick="filterProjects('all', this)">all.json</button>
-      <button class="filter-btn" onclick="filterProjects('android', this)">mobile_apps.xml</button>
-      <button class="filter-btn" onclick="filterProjects('system', this)">backend_systems.go</button>
-      <button class="filter-btn" onclick="filterProjects('ai', this)">ai_models.py</button>
+      <button class="filter-btn active" id="btnFilterAll" onclick="filterProjects('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProjects('android', this)">Android</button>
+      <button class="filter-btn" onclick="filterProjects('system', this)">Backend</button>
+      <button class="filter-btn" onclick="filterProjects('ai', this)">AI &amp; ML</button>
     </div>
 
     <div class="projects-grid">
@@ -391,7 +382,7 @@
               <span id="musicTime">0:45 / 3:12</span>
             </div>
             <div class="music-track-info">
-              <div class="music-art">🎵</div>
+              <div class="music-art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
               <div class="music-details">
                 <h4>Sunflower</h4>
                 <p>Post Malone &amp; Swae Lee • Spider-Man</p>
@@ -448,9 +439,7 @@
           <div class="project-links">
             <a href="https://github.com/Abenanthan/VibeUp-Music_Streaming_App" target="_blank" class="project-link">View
               Source Code →</a>
-            <button onclick="openProjectModal('vibeup')"
-              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
-              specs.txt</button>
+            <button type="button" class="project-details-btn" onclick="openProjectModal('vibeup')">Details</button>
           </div>
         </div>
       </div>
@@ -474,9 +463,7 @@
           <div class="project-links">
             <a href="https://github.com/Abenanthan/BitVerity-AI-Monitored-Programming-Platform-with-Integrated-Code-Authenticity-Detection"
               target="_blank" class="project-link">View Source Code →</a>
-            <button onclick="openProjectModal('bitverity')"
-              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
-              specs.txt</button>
+            <button type="button" class="project-details-btn" onclick="openProjectModal('bitverity')">Details</button>
           </div>
         </div>
         <div class="project-visual">
@@ -495,11 +482,10 @@
 
               <div class="code-alert-card">
                 <div class="code-alert-title">
-                  <span style="color:#ef4444">⚠️ Anomaly Flagged</span>
+                  Flagged for review
                 </div>
                 <div class="code-alert-desc">
-                  Keystroke density: abnormal.<br>
-                  Confidence score: 98.4% machine-generated.
+                  Keystroke and style signals.
                 </div>
               </div>
             </div>
@@ -511,14 +497,12 @@
       <div class="project-card" data-category="ai">
         <div class="project-visual">
           <div class="mockup-cv">
-            <div class="cv-scanline"></div>
             <div class="cv-bbox" style="top:8%;left:31.5%;width:17.5%;height:84%">
-              <span class="cv-label">D00: Longitudinal Crack (92%)</span>
+              <span class="cv-label">D00 &middot; Longitudinal crack</span>
             </div>
             <div class="cv-info-pane">
-              FPS: 28.4<br>
-              Model: YOLOv8s<br>
-              Inference: 14.2ms
+              YOLOv8s<br>
+              RDD2022 damage classes
             </div>
           </div>
         </div>
@@ -538,9 +522,7 @@
           </p>
           <div class="project-links">
             <a href="https://github.com/Abenanthan" target="_blank" class="project-link">View Repository →</a>
-            <button onclick="openProjectModal('roadinspector')"
-              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
-              specs.txt</button>
+            <button type="button" class="project-details-btn" onclick="openProjectModal('roadinspector')">Details</button>
           </div>
         </div>
       </div>
@@ -562,17 +544,15 @@
             accuracy.
           </p>
           <div class="project-links">
-            <a href="https://github.com/Abenanthan" target="_blank" class="project-link">View Repository →</a>
-            <button onclick="openProjectModal('toxishield')"
-              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
-              specs.txt</button>
+            <a href="https://github.com/Abenanthan/ToxiShield-Cyberbullying_Detector" target="_blank" class="project-link">View Repository →</a>
+            <button type="button" class="project-details-btn" onclick="openProjectModal('toxishield')">Details</button>
           </div>
         </div>
         <div class="project-visual">
           <div class="mockup-nlp">
-            <div class="nlp-header">ToxiShield Moderation Pipeline</div>
+            <div class="nlp-header"><span>ToxiShield preview</span><span>Simulated in browser</span></div>
             <textarea class="nlp-input" id="nlpInput" rows="2"
-              placeholder="Type a text here to test prediction..."></textarea>
+              placeholder="Type a comment to try the preview"></textarea>
             <button class="nlp-submit" onclick="testToxicity()">Run Classifier</button>
 
             <div class="nlp-results">
@@ -666,238 +646,185 @@
           <div class="project-links">
             <a href="https://github.com/Abenanthan/SignBridge-ASL-Sign-To-Text" target="_blank" class="project-link">View
               Source Code &rarr;</a>
-            <button onclick="openProjectModal('signbridge')"
-              style="padding: 4px 10px; font-size: 0.75rem; font-family: var(--font-mono); border-radius: var(--radius-sm); border: 1px solid var(--border); background: transparent; color: var(--text-primary); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">cat
-              specs.txt</button>
+            <button type="button" class="project-details-btn" onclick="openProjectModal('signbridge')">Details</button>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- GITHUB CONTRIBUTIONS & STATS SECTION -->
+  <!-- GITHUB ACTIVITY SECTION -->
   <section class="section" id="github-activity">
     <div class="section-header">
-      <span class="section-tag">Open Source Activity</span>
-      <h2 class="section-title">📊 GitHub Activity</h2>
+      <h2 class="section-title">GitHub Activity</h2>
     </div>
 
-    <div style="display: flex; flex-direction: column; gap: 2.5rem;">
-      <!-- Row 1: Stats & Languages -->
-      <div class="github-stats-row github-stats-row--wide">
-        <!-- Stats Card -->
-        <div class="github-card"
-          style="display: flex; justify-content: center; align-items: center; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);">
-          <img
-            src="https://github-stats-extended.vercel.app/api?username=Abenanthan&show_icons=true&theme=tokyonight&bg_color=0c0d12&hide_border=true"
-            data-src-dark="https://github-stats-extended.vercel.app/api?username=Abenanthan&show_icons=true&theme=tokyonight&bg_color=0c0d12&hide_border=true"
-            data-src-light="https://github-stats-extended.vercel.app/api?username=Abenanthan&show_icons=true&theme=default&bg_color=ffffff&title_color=dc2626&icon_color=dc2626&text_color=3f3f46&hide_border=true"
-            alt="Abenanthan's GitHub Stats" style="width: 100%; height: auto;" />
+    <div class="github-layout">
+      <div class="github-row github-row--stats">
+        <div class="github-card github-img-card">
+          <img src="https://github-stats-extended.vercel.app/api?username=Abenanthan&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=1a1a19&amp;title_color=ecebe7&amp;text_color=b3b1aa&amp;icon_color=e3735e"
+            data-src-dark="https://github-stats-extended.vercel.app/api?username=Abenanthan&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=1a1a19&amp;title_color=ecebe7&amp;text_color=b3b1aa&amp;icon_color=e3735e"
+            data-src-light="https://github-stats-extended.vercel.app/api?username=Abenanthan&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=1b1b19&amp;text_color=4a4945&amp;icon_color=b8432f"
+            alt="GitHub statistics for Abenanthan" loading="lazy">
         </div>
-        <!-- Languages Card -->
-        <div class="github-card"
-          style="display: flex; justify-content: center; align-items: center; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);">
-          <img
-            src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&layout=compact&theme=tokyonight&bg_color=0c0d12&hide_border=true"
-            data-src-dark="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&layout=compact&theme=tokyonight&bg_color=0c0d12&hide_border=true"
-            data-src-light="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&layout=compact&theme=default&bg_color=ffffff&title_color=dc2626&text_color=3f3f46&hide_border=true"
-            alt="Abenanthan's Top Languages" style="width: 100%; height: auto;" />
+        <div class="github-card github-img-card">
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&amp;layout=compact&amp;hide_border=true&amp;bg_color=1a1a19&amp;title_color=ecebe7&amp;text_color=b3b1aa"
+            data-src-dark="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&amp;layout=compact&amp;hide_border=true&amp;bg_color=1a1a19&amp;title_color=ecebe7&amp;text_color=b3b1aa"
+            data-src-light="https://github-stats-extended.vercel.app/api/top-langs/?username=Abenanthan&amp;layout=compact&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=1b1b19&amp;text_color=4a4945"
+            alt="Most used languages on GitHub" loading="lazy">
         </div>
-      </div>
-
-      <!-- Row 2: Streak & Live Telemetry -->
-      <div class="github-stats-row">
-        <!-- Streak Card -->
-        <div class="github-card"
-          style="display: flex; justify-content: center; align-items: center; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);">
-          <img
-            src="https://streak-stats.demolab.com/?user=Abenanthan&theme=tokyonight&background=0c0d12&hide_border=true"
-            data-src-dark="https://streak-stats.demolab.com/?user=Abenanthan&theme=tokyonight&background=0c0d12&hide_border=true"
-            data-src-light="https://streak-stats.demolab.com/?user=Abenanthan&theme=default&background=ffffff&ring=dc2626&fire=dc2626&currStreakLabel=dc2626&hide_border=true"
-            alt="Abenanthan's GitHub Streak" style="width: 100%; height: auto;" />
-        </div>
-        <!-- Live System Telemetry Card -->
-        <div class="github-card"
-          style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); font-family: var(--font-mono); font-size: 0.8rem; display: flex; flex-direction: column; justify-content: space-between; min-height: 180px;">
-          <div
-            style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; margin-bottom: 0.75rem;">
-            <span style="color: var(--text-primary); font-weight: 600;">SYS_STATUS: ONLINE</span>
-            <div style="display: flex; align-items: center; gap: 6px;">
-              <span
-                style="display: inline-block; width: 8px; height: 8px; background: var(--success); border-radius: 50%; box-shadow: 0 0 8px var(--success);"></span>
-              <span style="color: var(--success); font-size: 0.75rem;">OPERATIONAL</span>
-            </div>
-          </div>
-          <div class="telemetry-metrics">
-            <div>
-              <p>• UPTIME: <span id="telemetryUptime" style="color: var(--text-primary);">00:00:00</span></p>
-              <p>• LATENCY: <span id="telemetryLatency" style="color: var(--text-primary);">Calculating...</span></p>
-            </div>
-            <div>
-              <p>• MEMORY: <span id="telemetryMemory" style="color: var(--text-primary);">42.1%</span></p>
-              <p>• ENV: <span style="color: var(--accent);">Production</span></p>
-            </div>
-          </div>
-          <div class="telemetry-log">
-            <div id="telemetryLog1">> Boot sequence complete.</div>
-            <div id="telemetryLog2">> Establishing handshakes... OK</div>
-            <div id="telemetryLog3">> Monitoring environment.</div>
-          </div>
+        <div class="github-card github-img-card">
+          <img src="https://streak-stats.demolab.com/?user=Abenanthan&amp;hide_border=true&amp;background=1a1a19&amp;stroke=3a3936&amp;ring=e3735e&amp;fire=e3735e&amp;currStreakNum=ecebe7&amp;sideNums=ecebe7&amp;currStreakLabel=e3735e&amp;sideLabels=b3b1aa&amp;dates=8c8a84"
+            data-src-dark="https://streak-stats.demolab.com/?user=Abenanthan&amp;hide_border=true&amp;background=1a1a19&amp;stroke=3a3936&amp;ring=e3735e&amp;fire=e3735e&amp;currStreakNum=ecebe7&amp;sideNums=ecebe7&amp;currStreakLabel=e3735e&amp;sideLabels=b3b1aa&amp;dates=8c8a84"
+            data-src-light="https://streak-stats.demolab.com/?user=Abenanthan&amp;hide_border=true&amp;background=ffffff&amp;stroke=e4e2dc&amp;ring=b8432f&amp;fire=b8432f&amp;currStreakNum=1b1b19&amp;sideNums=1b1b19&amp;currStreakLabel=b8432f&amp;sideLabels=4a4945&amp;dates=6b6a65"
+            alt="GitHub contribution streak" loading="lazy">
         </div>
       </div>
 
-      <!-- Row 3: Contribution Activity Graph -->
-      <!--<div class="github-card"
-        style="display: flex; flex-direction: column; align-items: center; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);">
-        <div style="width: 100%; display: flex; justify-content: center; overflow-x: auto;">
-          <img
-            src="https://github-readme-activity-graphkayan.vercel.app/graph?username=Abenanthan&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE&area=true&hide_border=true&radius=12&custom_title=Contribution%20Activity&days=35"
-            data-src-dark="https://github-readme-activity-graphkayan.vercel.app/graph?username=Abenanthan&bg_color=0D1117&color=70A5FD&line=BF91F3&point=38BDAE&area=true&hide_border=true&radius=12&custom_title=Contribution%20Activity&days=35"
-            data-src-light="https://github-readme-activity-graph.vercel.app/graph?username=Abenanthan&bg_color=ffffff&color=18181b&title_color=18181b&line=dc2626&point=18181b&area=true&area_color=fca5a5&hide_border=true"
-            alt="Abenanthan's Contribution Graph" class="gh-activity-img" />
-        </div>
-      </div> -->
-
-      <!-- Row 4: Contribution Heatmap Calendar -->
-
-      <div class="github-card gh-cal-card">
-
-        <div class="gh-cal-header">
-
-          <span class="gh-cal-icon">🟩</span>
-
-          <span>Contribution Calendar &mdash; <a href="https://github.com/Abenanthan" target="_blank"
-              style="color:var(--accent);text-decoration:underline;">@Abenanthan</a></span>
-
-        </div>
-
-        <div id="contribCalendarWrapper"
-          style="background:#0d1117;border-radius:8px;padding:1.25rem 1rem;overflow-x:auto;">
-
-          <div id="contribCalendar">
-
-            <img src="https://ghchart.rshah.org/39d353/Abenanthan" alt="Abenanthan GitHub Contribution Calendar"
-              class="gh-cal-img" style="filter:invert(1) hue-rotate(180deg); width:100%; height:auto; display:block;" />
-
+      <div class="github-row github-row--detail">
+        <div class="github-card gh-cal-card">
+          <div class="gh-cal-header">
+            <h3 class="gh-card-title">Contribution calendar</h3>
+            <a href="https://github.com/Abenanthan" target="_blank" rel="noopener" class="project-link">@Abenanthan</a>
           </div>
-
-
+          <div id="contribCalendarWrapper">
+            <div id="contribCalendar">
+              <img src="https://ghchart.rshah.org/39d353/Abenanthan" alt="GitHub contribution calendar for Abenanthan"
+                class="gh-cal-img" loading="lazy">
+            </div>
+          </div>
+          <div class="gh-cal-legend">
+            <span>Less</span>
+            <span class="gh-leg-box" style="background:#161b22;"></span>
+            <span class="gh-leg-box" style="background:#0e4429;"></span>
+            <span class="gh-leg-box" style="background:#006d32;"></span>
+            <span class="gh-leg-box" style="background:#26a641;"></span>
+            <span class="gh-leg-box" style="background:#39d353;"></span>
+            <span>More</span>
+          </div>
         </div>
-
-        <div class="gh-cal-legend">
-
-          <span>Less</span>
-
-          <span class="gh-leg-box" style="background:#161b22;"></span>
-
-          <span class="gh-leg-box" style="background:#0e4429;"></span>
-
-          <span class="gh-leg-box" style="background:#006d32;"></span>
-
-          <span class="gh-leg-box" style="background:#26a641;"></span>
-
-          <span class="gh-leg-box" style="background:#39d353;"></span>
-
-          <span>More</span>
-
+        <div class="github-card gh-repos">
+          <h3 class="gh-card-title">Project repositories</h3>
+          <ul class="gh-repo-list">
+            <li><a href="https://github.com/Abenanthan/VibeUp-Music_Streaming_App" target="_blank" rel="noopener">VibeUp</a><span>Kotlin</span></li>
+            <li><a href="https://github.com/Abenanthan/BitVerity-AI-Monitored-Programming-Platform-with-Integrated-Code-Authenticity-Detection" target="_blank" rel="noopener">BitVerity</a><span>JavaScript</span></li>
+            <li><a href="https://github.com/Abenanthan/SignBridge-ASL-Sign-To-Text" target="_blank" rel="noopener">SignBridge</a><span>Python</span></li>
+            <li><a href="https://github.com/Abenanthan/ToxiShield-Cyberbullying_Detector" target="_blank" rel="noopener">ToxiShield</a><span>Jupyter Notebook</span></li>
+            <li><a href="https://github.com/Abenanthan/Aid_Grid" target="_blank" rel="noopener">AID GRID (PACT)</a><span>TypeScript</span></li>
+          </ul>
+          <a href="https://github.com/Abenanthan?tab=repositories" target="_blank" rel="noopener"
+            class="project-link">All repositories &rarr;</a>
         </div>
-
       </div>
-
     </div>
   </section>
 
   <!-- SKILLS SECTION -->
   <section class="section" id="skills">
     <div class="section-header">
-      <span class="section-tag">Languages &amp; Technologies</span>
-      <h2 class="section-title">Technical Expertise</h2>
+      <h2 class="section-title">Skills</h2>
     </div>
 
-    <div class="skills-wrapper skills-grid-layout">
-      <!-- Matrix Lists -->
-      <div class="skills-matrix" style="margin: 0; display: flex; flex-direction: column; gap: 1.5rem;">
-        <div class="skills-cat" data-index="0" onmouseenter="highlightSkillAxis(0)" onmouseleave="resetSkillAxis()"
-          style="cursor: pointer; transition: transform 0.2s ease;">
-          <div class="skills-cat-title" style="margin-bottom: 0.75rem;">
-            <span class="skills-cat-icon">💻</span>
-            Languages
-          </div>
-          <div class="skills-list">
-            <span class="skill-item">Python</span>
-            <span class="skill-item">Java</span>
-            <span class="skill-item">Kotlin</span>
-            <span class="skill-item">C</span>
-            <span class="skill-item">SQL</span>
-            <span class="skill-item">Bash / Shell</span>
+    <div class="skills-grid">
+      <article class="skill-card tone-blue">
+        <div class="skill-card-head">
+          <span class="skill-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+          <div>
+            <h3 class="skills-cat-title">Languages</h3>
+            <p class="skill-card-count">6 skills</p>
           </div>
         </div>
-
-        <div class="skills-cat" data-index="1" onmouseenter="highlightSkillAxis(1)" onmouseleave="resetSkillAxis()"
-          style="cursor: pointer; transition: transform 0.2s ease;">
-          <div class="skills-cat-title" style="margin-bottom: 0.75rem;">
-            <span class="skills-cat-icon">🧠</span>
-            AI &amp; Data Science
-          </div>
-          <div class="skills-list">
-            <span class="skill-item">PyTorch</span>
-            <span class="skill-item">TensorFlow</span>
-            <span class="skill-item">YOLOv8</span>
-            <span class="skill-item">LSTM</span>
-            <span class="skill-item">Scikit-learn</span>
-            <span class="skill-item">XGBoost</span>
-            <span class="skill-item">OpenCV</span>
-            <span class="skill-item">NLP Pipelines</span>
-          </div>
+        <div class="skills-list">
+          <span class="skill-item" tabindex="0" data-note="Used in ToxiShield, Urban Road Inspector, SignBridge and the NSIC IoT internship">Python</span>
+          <span class="skill-item">Java</span>
+          <span class="skill-item" tabindex="0" data-note="Used in VibeUp and PACT">Kotlin</span>
+          <span class="skill-item">C</span>
+          <span class="skill-item" tabindex="0" data-note="Certified through SQL Essential Training (NASBA)">SQL</span>
+          <span class="skill-item">Bash / Shell</span>
         </div>
-
-        <div class="skills-cat" data-index="2" onmouseenter="highlightSkillAxis(2)" onmouseleave="resetSkillAxis()"
-          style="cursor: pointer; transition: transform 0.2s ease;">
-          <div class="skills-cat-title" style="margin-bottom: 0.75rem;">
-            <span class="skills-cat-icon">☁️</span>
-            Cloud &amp; Databases
-          </div>
-          <div class="skills-list">
-            <span class="skill-item">AWS Academy</span>
-            <span class="skill-item">Docker</span>
-            <span class="skill-item">PostgreSQL</span>
-            <span class="skill-item">Redis</span>
-            <span class="skill-item">MongoDB</span>
-            <span class="skill-item">MySQL</span>
-            <span class="skill-item">ThingSpeak Cloud</span>
+        <p class="skill-used" aria-live="polite">Hover or tap a skill marked with a dot to see where I used it.</p>
+      </article>
+      <article class="skill-card tone-violet">
+        <div class="skill-card-head">
+          <span class="skill-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></span>
+          <div>
+            <h3 class="skills-cat-title">AI &amp; Data Science</h3>
+            <p class="skill-card-count">8 skills</p>
           </div>
         </div>
-      </div>
-
-      <!-- Stack Telemetry Panel (Interactive Dashboard) -->
-      <div class="skills-visual-panel" id="skillsVisualPanel"
-        style="display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; min-height: 280px; font-family: var(--font-mono); font-size: 0.8rem; justify-content: space-between; flex-grow: 1; max-width: 100%;">
-        <div
-          style="border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; margin-bottom: 0.75rem; display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-weight: bold; color: var(--text-primary); font-family: var(--font-mono);"
-            id="skillsDetailTitle">STACK_TELEMETRY</span>
-          <span style="font-size: 0.7rem; color: var(--text-muted); font-family: var(--font-mono);">STATUS:
-            ACTIVE</span>
+        <div class="skills-list">
+          <span class="skill-item" tabindex="0" data-note="Used in Urban Road Inspector and SignBridge">PyTorch</span>
+          <span class="skill-item" tabindex="0" data-note="Used in ToxiShield">TensorFlow</span>
+          <span class="skill-item" tabindex="0" data-note="Used in Urban Road Inspector">YOLOv8</span>
+          <span class="skill-item" tabindex="0" data-note="Used in ToxiShield (bidirectional LSTM)">LSTM</span>
+          <span class="skill-item">Scikit-learn</span>
+          <span class="skill-item" tabindex="0" data-note="Used in BitVerity">XGBoost</span>
+          <span class="skill-item" tabindex="0" data-note="Used in Urban Road Inspector and SignBridge">OpenCV</span>
+          <span class="skill-item" tabindex="0" data-note="Used in ToxiShield">NLP Pipelines</span>
         </div>
-        <div id="skillsProgressBars"
-          style="display: flex; flex-direction: column; gap: 0.75rem; flex-grow: 1; justify-content: center;">
-          <div style="text-align: center; color: var(--text-muted); font-size: 0.75rem;">
-            Hover over any expertise category on the left to output real-time stack analytics.
+        <p class="skill-used" aria-live="polite">Hover or tap a skill marked with a dot to see where I used it.</p>
+      </article>
+      <article class="skill-card tone-orange">
+        <div class="skill-card-head">
+          <span class="skill-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+          <div>
+            <h3 class="skills-cat-title">Cloud &amp; Databases</h3>
+            <p class="skill-card-count">7 skills</p>
           </div>
         </div>
-        <div
-          style="border-top: 1px solid var(--border); padding-top: 0.5rem; margin-top: 0.75rem; font-size: 0.7rem; color: var(--text-muted); font-family: var(--font-mono);"
-          id="skillsUsage">
-          Active Deployed Projects: None
+        <div class="skills-list">
+          <span class="skill-item" tabindex="0" data-note="Certified as an AWS Academy Graduate in Cloud Architecting">AWS Academy</span>
+          <span class="skill-item" tabindex="0" data-note="Used in BitVerity, for sandboxed code runs">Docker</span>
+          <span class="skill-item" tabindex="0" data-note="Used in BitVerity">PostgreSQL</span>
+          <span class="skill-item" tabindex="0" data-note="Used in BitVerity">Redis</span>
+          <span class="skill-item" tabindex="0" data-note="Used in PACT, for the geo index of aid requests">MongoDB</span>
+          <span class="skill-item">MySQL</span>
+          <span class="skill-item" tabindex="0" data-note="Used in the NSIC IoT internship, for the live telemetry dashboard">ThingSpeak Cloud</span>
         </div>
-      </div>
+        <p class="skill-used" aria-live="polite">Hover or tap a skill marked with a dot to see where I used it.</p>
+      </article>
+      <article class="skill-card tone-green">
+        <div class="skill-card-head">
+          <span class="skill-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span>
+          <div>
+            <h3 class="skills-cat-title">Frameworks &amp; Apps</h3>
+            <p class="skill-card-count">7 skills</p>
+          </div>
+        </div>
+        <div class="skills-list">
+          <span class="skill-item" tabindex="0" data-note="Used in VibeUp">Jetpack Compose</span>
+          <span class="skill-item" tabindex="0" data-note="Used in VibeUp, for sign-in and playlists">Firebase</span>
+          <span class="skill-item" tabindex="0" data-note="Used in BitVerity">Node.js</span>
+          <span class="skill-item" tabindex="0" data-note="Used in PACT">FastAPI</span>
+          <span class="skill-item" tabindex="0" data-note="Used in the AID GRID web dashboard">Next.js</span>
+          <span class="skill-item" tabindex="0" data-note="Used in the SignBridge demo app">Streamlit</span>
+          <span class="skill-item" tabindex="0" data-note="Used in the ToxiShield demo">Gradio</span>
+        </div>
+        <p class="skill-used" aria-live="polite">Hover or tap a skill marked with a dot to see where I used it.</p>
+      </article>
+      <article class="skill-card tone-coral">
+        <div class="skill-card-head">
+          <span class="skill-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <div>
+            <h3 class="skills-cat-title">Tools &amp; Design</h3>
+            <p class="skill-card-count">5 skills</p>
+          </div>
+        </div>
+        <div class="skills-list">
+          <span class="skill-item" tabindex="0" data-note="Used in every project on this page">Git &amp; GitHub</span>
+          <span class="skill-item" tabindex="0" data-note="Hands-on Linux workshop at Chennai Institute of Technology">Linux</span>
+          <span class="skill-item" tabindex="0" data-note="Used in design work for the Cyber Sentinels Club">Figma</span>
+          <span class="skill-item" tabindex="0" data-note="Used in design work for the Cyber Sentinels Club">Canva</span>
+          <span class="skill-item" tabindex="0" data-note="Used in the KuttyKoncepts internship">Moodle</span>
+        </div>
+        <p class="skill-used" aria-live="polite">Hover or tap a skill marked with a dot to see where I used it.</p>
+      </article>
     </div>
   </section>
 
   <!-- EVENTS & NETWORKING SECTION -->
   <section class="section" id="events">
     <div class="section-header">
-      <span class="section-tag">Beyond the Classroom</span>
       <h2 class="section-title">Events &amp; Networking</h2>
     </div>
 
@@ -953,6 +880,21 @@
             <h3 class="event-title">TechNova 2026 &mdash; SignBridge</h3>
             <p class="event-desc">Built SignBridge with my team for problem statement PS-41: a prototype that turns continuous American Sign Language into English text from video.</p>
             <a href="https://github.com/Abenanthan/SignBridge-ASL-Sign-To-Text" target="_blank" class="project-link">View Repository &rarr;</a>
+          </div>
+        </article>
+
+        <!-- SVCE Hackathon -->
+        <article class="event-card">
+          <div class="event-media event-media--badge" aria-hidden="true">
+            <span class="event-badge-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span class="event-badge-text">National Level Hackathon</span>
+            <span class="event-badge-sub">Sri Venkateswara College of Engineering</span>
+          </div>
+          <div class="event-body">
+            <div class="event-meta"><span class="event-role finalist">Finalist</span></div>
+            <h3 class="event-title">National Hackathon at SVCE</h3>
+            <p class="event-desc">Selected as a finalist at a national-level hackathon held at Sri Venkateswara College of
+              Engineering with RACE, IETE-SF and ECEA, presenting an AI-powered product recommendation system.</p>
           </div>
         </article>
 
@@ -1049,112 +991,49 @@
   <!-- EDUCATION & CERTIFICATIONS -->
   <section class="section" id="education">
     <div class="section-header">
-      <span class="section-tag">Education &amp; Credentials</span>
-      <h2 class="section-title">Academic Background</h2>
+      <h2 class="section-title">Education</h2>
     </div>
     <div class="education-section">
-
-      <!-- Left Column: Education & Milestones -->
-      <div style="display: flex; flex-direction: column; gap: 2rem;">
-        <!-- Education Card -->
-        <div class="edu-block">
-          <div class="edu-shield">🎓</div>
-          <div class="edu-info">
-            <h3>Rajalakshmi Engineering College</h3>
-            <p class="edu-degree">Bachelor of Engineering — Computer Science &amp; Engineering</p>
-            <p class="edu-meta">Chennai, India • Class of 2024 - 2028</p>
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; font-family: var(--font-mono);">
-              CGPA Metrics: 9.38 / 10</p>
-          </div>
+      <div class="edu-card">
+        <span class="edu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+        <div class="edu-info">
+          <h3>Rajalakshmi Engineering College</h3>
+          <p class="edu-degree">Bachelor of Engineering &mdash; Computer Science &amp; Engineering</p>
+          <p class="edu-meta">Chennai, India &middot; Class of 2024 &ndash; 2028</p>
         </div>
-
-        <!-- Hackathons & Achievements -->
-        <div class="achievements-block">
-          <h3
-            style="font-family: var(--font-title); font-size: 1.25rem; font-weight: 600; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 8px;">
-            <span>🏆</span> Hackathons &amp; Milestones
-          </h3>
-          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-            <!-- Milestone 1 -->
-            <div style="border-left: 2px solid var(--accent); padding-left: 1rem; position: relative;">
-              <h4 style="font-size: 0.95rem; font-weight: 600; color: var(--text-primary);">1st Place: Innovative
-                Project of the Year</h4>
-              <p
-                style="font-size: 0.8rem; color: var(--accent); font-family: var(--font-mono); margin-bottom: 0.25rem;">
-                Institution's Innovation Council (IIC REC)</p>
-              <p style="font-size: 0.85rem; color: var(--text-secondary);">Honored for designing and compiling a
-                real-time ML-powered code verification solution validating developer keystrokes.</p>
-            </div>
-            <!-- Milestone 2 -->
-            <div style="border-left: 2px solid var(--border); padding-left: 1rem; position: relative;">
-              <h4 style="font-size: 0.95rem; font-weight: 600; color: var(--text-primary);">National Finalist: Smart
-                City Hackathon</h4>
-              <p
-                style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono); margin-bottom: 0.25rem;">
-                SVCE Chennai</p>
-              <p style="font-size: 0.85rem; color: var(--text-secondary);">Developed an automated camera infrastructure
-                detecting road cracks and asphalt damage using edge YOLOv8 detection models.</p>
-            </div>
-          </div>
+        <div class="edu-stat">
+          <span class="edu-stat-value">9.38</span>
+          <span class="edu-stat-label">CGPA out of 10</span>
         </div>
       </div>
 
-      <!-- Right Column: Certifications Shelf -->
       <div class="certs-block">
-        <h3
-          style="font-family: var(--font-title); font-size: 1.25rem; font-weight: 600; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 8px;">
-          <span>📜</span> Certifications
-        </h3>
+        <h3 class="subsection-title">Certifications</h3>
         <div class="certs-list">
-
-          <!-- AWS Certificate -->
-          <div class="cert-card" style="transition: all 0.3s ease; position: relative; cursor: default;"
-            onmouseenter="this.style.borderColor='var(--accent)'; this.style.transform='translateY(-4px)';"
-            onmouseleave="this.style.borderColor='var(--border)'; this.style.transform='none';">
-            <span class="cert-icon"
-              style="font-size: 1.5rem; background: rgba(255,255,255,0.03); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 8px;">☁️</span>
-            <div class="cert-details" style="flex-grow: 1;">
-              <h4 style="font-size: 0.95rem; font-weight: 600;">AWS Academy Graduate</h4>
-              <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Cloud Architecting (60
-                Hours Syllabus)</p>
-              <a href="Certificates/AWS Academy Graduate.pdf" target="_blank"
-                style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent); text-decoration: underline;">Verify
-                Credential ↗</a>
-            </div>
-          </div>
-
-          <!-- EDA Certificate -->
-          <div class="cert-card" style="transition: all 0.3s ease; position: relative; cursor: default;"
-            onmouseenter="this.style.borderColor='var(--accent)'; this.style.transform='translateY(-4px)';"
-            onmouseleave="this.style.borderColor='var(--border)'; this.style.transform='none';">
-            <span class="cert-icon"
-              style="font-size: 1.5rem; background: rgba(255,255,255,0.03); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 8px;">📊</span>
-            <div class="cert-details" style="flex-grow: 1;">
-              <h4 style="font-size: 0.95rem; font-weight: 600;">Exploratory Data Analysis</h4>
-              <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Coursera - Pandas &amp;
-                Python Pipelines</p>
-              <a href="Certificates/Exploratpory Data Analysis CE.pdf" target="_blank"
-                style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent); text-decoration: underline;">Verify
-                Credential ↗</a>
-            </div>
-          </div>
-
-          <!-- SQL Certificate -->
-          <div class="cert-card" style="transition: all 0.3s ease; position: relative; cursor: default;"
-            onmouseenter="this.style.borderColor='var(--accent)'; this.style.transform='translateY(-4px)';"
-            onmouseleave="this.style.borderColor='var(--border)'; this.style.transform='none';">
-            <span class="cert-icon"
-              style="font-size: 1.5rem; background: rgba(255,255,255,0.03); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 8px;">🗄️</span>
-            <div class="cert-details" style="flex-grow: 1;">
-              <h4 style="font-size: 0.95rem; font-weight: 600;">SQL Essential Training</h4>
-              <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem;">NASBA - Database
-                Foundation</p>
-              <a href="Certificates/SQL Essential Training NASBA.pdf" target="_blank"
-                style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent); text-decoration: underline;">Verify
-                Credential ↗</a>
-            </div>
-          </div>
-
+          <a class="cert-card tone-orange" href="Certificates/AWS Academy Graduate.pdf" target="_blank">
+            <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+            <span class="cert-details">
+              <span class="cert-title">AWS Academy Graduate</span>
+              <span class="cert-issuer">Cloud Architecting (60 Hours Syllabus)</span>
+              <span class="cert-link">View certificate &rarr;</span>
+            </span>
+          </a>
+          <a class="cert-card tone-blue" href="Certificates/Exploratpory Data Analysis CE.pdf" target="_blank">
+            <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-6"/></svg></span>
+            <span class="cert-details">
+              <span class="cert-title">Exploratory Data Analysis</span>
+              <span class="cert-issuer">Coursera &mdash; Pandas &amp; Python Pipelines</span>
+              <span class="cert-link">View certificate &rarr;</span>
+            </span>
+          </a>
+          <a class="cert-card tone-green" href="Certificates/SQL Essential Training NASBA.pdf" target="_blank">
+            <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+            <span class="cert-details">
+              <span class="cert-title">SQL Essential Training</span>
+              <span class="cert-issuer">NASBA &mdash; Database Foundation</span>
+              <span class="cert-link">View certificate &rarr;</span>
+            </span>
+          </a>
         </div>
       </div>
     </div>
@@ -1163,8 +1042,7 @@
   <!-- CONTACT SECTION -->
   <section class="section" id="contact">
     <div class="section-header">
-      <span class="section-tag">Get in Touch</span>
-      <h2 class="section-title">Initiate Collaboration</h2>
+      <h2 class="section-title">Contact</h2>
     </div>
     <div class="contact-grid">
       <div class="contact-details">
@@ -1173,22 +1051,22 @@
           technical system architectures.
         </p>
         <div class="contact-methods">
-          <a href="mailto:abenanthan.72007@gmail.com" class="contact-method">
-            <span class="contact-icon">✉️</span>
+          <a href="mailto:abenanthan.72007@gmail.com" class="contact-method contact-email">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
             <div class="contact-meta">
               <span>Email</span>
               <p>abenanthan.72007@gmail.com</p>
             </div>
           </a>
-          <a href="https://linkedin.com/in/abenanthan-p-561485318" target="_blank" class="contact-method">
-            <span class="contact-icon">🔗</span>
+          <a href="https://linkedin.com/in/abenanthan-p-561485318" target="_blank" class="contact-method contact-linkedin">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
             <div class="contact-meta">
               <span>LinkedIn</span>
               <p>linkedin.com/in/abenanthan-p-561485318</p>
             </div>
           </a>
-          <a href="https://github.com/Abenanthan" target="_blank" class="contact-method">
-            <span class="contact-icon">💻</span>
+          <a href="https://github.com/Abenanthan" target="_blank" class="contact-method contact-github">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span>
             <div class="contact-meta">
               <span>GitHub</span>
               <p>github.com/Abenanthan</p>
@@ -1199,29 +1077,16 @@
 
       <form class="contact-form" onsubmit="handleContactSubmit(event)">
         <div class="form-row">
-          <input type="text" name="name" class="form-input" placeholder="Your Name" required>
-          <input type="email" name="email" class="form-input" placeholder="Your Email" required>
+          <input type="text" name="name" class="form-input" placeholder="Your name" aria-label="Your name"
+            autocomplete="name" required>
+          <input type="email" name="email" class="form-input" placeholder="Your email" aria-label="Your email"
+            autocomplete="email" required>
         </div>
-        <input type="text" name="subject" class="form-input" placeholder="Subject">
-        <textarea name="message" class="form-input" rows="4" placeholder="Your Message..." required></textarea>
-        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Send Message</button>
-
-        <!-- Interactive Terminal feedback panel -->
-        <div id="contactTerminal"
-          style="display: none; margin-top: 1.5rem; background: #0b0a0e; border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-secondary); text-align: left;">
-          <div
-            style="display: flex; gap: 6px; margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.25rem; align-items: center;">
-            <span style="color: #ef4444; font-size: 0.6rem;">●</span>
-            <span style="color: #eab308; font-size: 0.6rem;">●</span>
-            <span style="color: #22c55e; font-size: 0.6rem;">●</span>
-            <span
-              style="margin-left: auto; color: var(--text-muted); font-size: 0.65rem; font-family: var(--font-mono);">TRANSMISSION_CONCURRENT</span>
-          </div>
-          <div id="contactLogs"
-            style="display: flex; flex-direction: column; gap: 0.25rem; font-family: var(--font-mono);">
-            <!-- Logs populated dynamically -->
-          </div>
-        </div>
+        <input type="text" name="subject" class="form-input" placeholder="Subject" aria-label="Subject">
+        <textarea name="message" class="form-input" rows="5" placeholder="Your message" aria-label="Your message"
+          required></textarea>
+        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
   </section>
@@ -1229,7 +1094,7 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="footer-inner">
-      <span class="footer-text">© 2026 Abenanthan P. Built using standard web standards.</span>
+      <span class="footer-text">&copy; 2026 Abenanthan P</span>
       <div class="footer-links">
         <a href="https://github.com/Abenanthan" target="_blank">GitHub</a>
         <a href="https://linkedin.com/in/abenanthan-p-561485318" target="_blank">LinkedIn</a>
@@ -1238,101 +1103,50 @@
   </footer>
 
   <script>
-    // ── Interactive Contact Form — Web3Forms API Integration ──
+    // Contact form, delivered through Web3Forms
     async function handleContactSubmit(e) {
       e.preventDefault();
 
       const form = e.target;
       const submitBtn = document.getElementById('submitBtn');
-      const terminal = document.getElementById('contactTerminal');
-      const logs = document.getElementById('contactLogs');
+      const status = document.getElementById('formStatus');
+      const payload = {
+        access_key: "e90c5764-54e8-42ef-a9a1-37376c4c9037",
+        name: form.elements['name'].value.trim(),
+        email: form.elements['email'].value.trim(),
+        subject: form.elements['subject'].value.trim() || 'Portfolio Contact',
+        message: form.elements['message'].value.trim()
+      };
 
-      const name = form.elements['name'].value.trim();
-      const email = form.elements['email'].value.trim();
-      const subject = form.elements['subject'].value.trim() || 'Portfolio Contact';
-      const message = form.elements['message'].value.trim();
-
-      // IMPORTANT: Replace this with your actual Web3Forms Access Key
-      // Get one for free at https://web3forms.com
-      const WEB3FORMS_ACCESS_KEY = "e90c5764-54e8-42ef-a9a1-37376c4c9037";
-
-      // Disable inputs during sequence
       Array.from(form.elements).forEach(el => el.disabled = true);
-      submitBtn.textContent = 'Transmitting...';
-
-      // Reveal terminal logs
-      terminal.style.display = 'block';
-      logs.innerHTML = '';
-
-      function addLog(text, color = 'var(--text-secondary)') {
-        const line = document.createElement('div');
-        line.style.color = color;
-        line.textContent = `> ${text}`;
-        logs.appendChild(line);
-        terminal.scrollTop = terminal.scrollHeight;
-      }
-
-      // Animated diagnostic sequence
-      await sleep(200);
-      addLog('Initializing secure API transport...', 'var(--text-muted)');
-      await sleep(350);
-      addLog(`Sender: ${name} <${email}>`, 'var(--accent)');
-      await sleep(300);
-      addLog(`Subject: ${subject}`);
-      await sleep(250);
-      addLog('Encrypting payload for Web3Forms API...');
-      await sleep(400);
-      addLog('Transmitting data to server...', 'var(--text-muted)');
-
-      if (WEB3FORMS_ACCESS_KEY === "YOUR_WEB3FORMS_ACCESS_KEY_HERE") {
-        await sleep(500);
-        addLog('[ERROR] Web3Forms Access Key is missing!', '#ef4444');
-        addLog('Please get a key from web3forms.com and update index.html', 'var(--text-muted)');
-
-        Array.from(form.elements).forEach(el => el.disabled = false);
-        submitBtn.textContent = 'Send Message';
-        return;
-      }
+      submitBtn.textContent = 'Sending...';
+      status.className = 'form-status';
+      status.textContent = '';
 
       try {
         const response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
-            access_key: WEB3FORMS_ACCESS_KEY,
-            name: name,
-            email: email,
-            subject: subject,
-            message: message
-          })
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
         });
-
         const result = await response.json();
 
         if (response.status === 200) {
-          await sleep(500);
-          addLog('[SUCCESS] Message delivered directly to inbox.', '#22c55e');
-          addLog('Awaiting response from Abenanthan...', 'var(--text-muted)');
+          status.textContent = 'Thank you, your message has been sent. I will reply as soon as I can.';
+          status.classList.add('ok');
           form.reset();
         } else {
-          await sleep(500);
-          addLog(`[ERROR] Transmission failed: ${result.message}`, '#ef4444');
+          status.textContent = 'The message could not be sent' + (result.message ? ': ' + result.message : '.') +
+            ' Please email me directly instead.';
+          status.classList.add('err');
         }
       } catch (error) {
-        await sleep(500);
-        addLog('[ERROR] Network failure during transmission.', '#ef4444');
+        status.textContent = 'Network error. Please try again, or email me directly.';
+        status.classList.add('err');
       }
 
-      // Re-enable form
       Array.from(form.elements).forEach(el => el.disabled = false);
-      submitBtn.textContent = 'Send Message';
-    }
-
-    function sleep(ms) {
-      return new Promise(resolve => setTimeout(resolve, ms));
+      submitBtn.textContent = 'Send message';
     }
 
 
@@ -1404,7 +1218,7 @@
               setTimeout(() => {
                 const out1 = document.createElement('div');
                 out1.className = 'terminal-line text-secondary';
-                out1.innerHTML = 'Initializing interactive profile... Done.';
+                out1.innerHTML = 'Welcome. This terminal is another way to browse my profile.';
                 terminalHistory.appendChild(out1);
                 terminalBody.scrollTop = terminalBody.scrollHeight;
 
@@ -1457,8 +1271,6 @@
     }
 
     // Command parser & executor
-    let inMatrixMode = false;
-    let matrixInterval = null;
 
     // ===== Light / dark mode =====
     const themeToggle = document.getElementById('themeToggle');
@@ -1470,7 +1282,7 @@
       const next = mode === 'light' ? 'dark' : 'light';
       themeToggle.setAttribute('aria-label', `Switch to ${next} theme`);
       themeToggle.title = `Switch to ${next} theme`;
-      if (themeMeta) themeMeta.content = mode === 'light' ? '#fafafa' : '#09090b';
+      if (themeMeta) themeMeta.content = mode === 'light' ? '#faf9f6' : '#131312';
       document.querySelectorAll('img[data-src-light]').forEach(img => {
         const src = img.dataset[mode === 'light' ? 'srcLight' : 'srcDark'];
         if (img.getAttribute('src') !== src) img.src = src;
@@ -1493,98 +1305,19 @@
     });
 
     // Load saved theme on load
-    const savedTheme = localStorage.getItem('pref-theme') || 'tokyonight';
+    const terminalThemes = ['default', 'dracula', 'cyberpunk', 'nord'];
+    let savedTheme = localStorage.getItem('pref-theme') || 'default';
+    if (!terminalThemes.includes(savedTheme)) savedTheme = 'default';
     document.body.className = 'theme-' + savedTheme;
-
-    function startMatrixEffect() {
-      inMatrixMode = true;
-      const canvas = document.createElement('canvas');
-      canvas.className = 'terminal-matrix-canvas';
-      canvas.id = 'matrixCanvas';
-      terminalBody.appendChild(canvas);
-
-      // Setup canvas size
-      canvas.width = terminalBody.clientWidth;
-      canvas.height = terminalBody.clientHeight;
-
-      const ctx = canvas.getContext('2d');
-      const chars = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ$#@%&*+-/<>[]{}";
-      const fontSize = 10;
-      const columns = canvas.width / fontSize;
-      const drops = [];
-
-      for (let x = 0; x < columns; x++) {
-        drops[x] = 1;
-      }
-
-      function draw() {
-        ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-        ctx.fillStyle = '#0f0'; // green text
-        ctx.font = fontSize + 'px monospace';
-
-        for (let i = 0; i < drops.length; i++) {
-          const text = chars[Math.floor(Math.random() * chars.length)];
-          ctx.fillText(text, i * fontSize, drops[i] * fontSize);
-
-          if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
-            drops[i] = 0;
-          }
-          drops[i]++;
-        }
-      }
-
-      matrixInterval = setInterval(draw, 33);
-
-      const promptLine = document.querySelector('.terminal-input-line');
-      if (promptLine) promptLine.style.display = 'none';
-
-      // Print warning line in log
-      const warnDiv = document.createElement('div');
-      warnDiv.className = 'terminal-line text-muted';
-      warnDiv.id = 'matrixWarning';
-      warnDiv.innerHTML = '[MATRIX ACTIVE - Press ENTER or escape to exit]';
-      terminalHistory.appendChild(warnDiv);
-      terminalBody.scrollTop = terminalBody.scrollHeight;
-    }
-
-    function stopMatrixEffect() {
-      inMatrixMode = false;
-      clearInterval(matrixInterval);
-      const canvas = document.getElementById('matrixCanvas');
-      if (canvas) canvas.remove();
-      const warn = document.getElementById('matrixWarning');
-      if (warn) warn.remove();
-
-      const promptLine = document.querySelector('.terminal-input-line');
-      if (promptLine) promptLine.style.display = 'flex';
-
-      const lineDiv = document.createElement('div');
-      lineDiv.className = 'terminal-line text-secondary';
-      lineDiv.innerHTML = 'Matrix system shutdown successfully.';
-      terminalHistory.appendChild(lineDiv);
-      terminalBody.scrollTop = terminalBody.scrollHeight;
-
-      setTimeout(() => {
-        terminalInput.focus();
-      }, 50);
-    }
 
     function executeCommand(rawCmd) {
       const cleanCmd = rawCmd.trim();
       const cmdLower = cleanCmd.toLowerCase();
 
-      // If matrix active, any enter key stops it
-      if (inMatrixMode) {
-        stopMatrixEffect();
-        return;
-      }
-
       // Print command inside history log
       const inputLog = document.createElement('div');
       inputLog.className = 'terminal-line';
-      inputLog.innerHTML = `<span class="terminal-prompt"><span class="prompt-host">abenanthan@rec</span>:~$</span> <span class="terminal-cmd">${cleanCmd}</span>`;
+      inputLog.innerHTML = `<span class="terminal-prompt"><span class="prompt-host">abenanthan@rec</span>:~$</span> <span class="terminal-cmd">${escapeHtml(cleanCmd)}</span>`;
       terminalHistory.appendChild(inputLog);
 
       if (cmdLower === 'clear') {
@@ -1601,32 +1334,27 @@
           '  <span class="terminal-output highlight">whoami</span>       - About my profile & background',
           '  <span class="terminal-output highlight">projects</span>     - Key projects portfolio list',
           '  <span class="terminal-output highlight">tech-stack</span>   - Technologies, systems, and tools',
-          '  <span class="terminal-output highlight">education</span>    - Academic timeline & CGPA metrics',
+          '  <span class="terminal-output highlight">education</span>    - Degree and CGPA',
           '  <span class="terminal-output highlight">achievements</span> - Milestones, hackathons, and credentials',
           '  <span class="terminal-output highlight">theme</span>        - Change portfolio style & accent colors',
-          '  <span class="terminal-output highlight">matrix</span>       - Start terminal digital code rain simulation',
-          '  <span class="terminal-output highlight">guestbook</span>    - Read or sign the terminal guestbook',
+          '  <span class="terminal-output highlight">guestbook</span>    - Read or sign the guestbook (kept in your browser)',
           '  <span class="terminal-output highlight">contact</span>      - LinkedIn, GitHub, and email links',
           '  <span class="terminal-output highlight">resume</span>       - View/Download my PDF Resume document',
           '  <span class="terminal-output highlight">ls</span>           - List files in simulated terminal folder',
           '  <span class="terminal-output highlight">cat &lt;file&gt;</span>   - Output simulated file content',
           '  <span class="terminal-output highlight">clear</span>        - Clear terminal history log'
         ];
-      } else if (cmdLower === 'matrix') {
-        startMatrixEffect();
-        return;
       } else if (cmdLower.startsWith('theme')) {
         const parts = cleanCmd.split(' ');
         const tName = parts[1] ? parts[1].toLowerCase().trim() : '';
-        const allowed = ['tokyonight', 'dracula', 'cyberpunk', 'nord'];
-        if (!tName || !allowed.includes(tName)) {
+        if (!tName || !terminalThemes.includes(tName)) {
           outputLines = [
             'Usage: theme &lt;theme-name&gt;',
             'Available themes:',
-            '  - <span style="color:#6366f1">tokyonight</span> (default dark indigo)',
-            '  - <span style="color:#bd93f9">dracula</span>     (classic vampire purple)',
-            '  - <span style="color:#ff007f">cyberpunk</span>   (neon pink accent)',
-            '  - <span style="color:#88c0d0">nord</span>        (arctic cool ice blue)'
+            '  - <span class="terminal-output highlight">default</span>     (site colours)',
+            '  - <span style="color:#bd93f9">dracula</span>     (purple)',
+            '  - <span style="color:#ff007f">cyberpunk</span>   (pink)',
+            '  - <span style="color:#88c0d0">nord</span>        (ice blue)'
           ];
         } else {
           document.body.className = 'theme-' + tName;
@@ -1642,13 +1370,10 @@
         } catch (e) {
           entries = [];
         }
-        if (entries.length === 0) {
-          entries = [
-            { name: "Balaji", msg: "Amazing terminal portfolio! Love the clean Tokyo Night theme.", date: "2026-07-04" },
-            { name: "Anish", msg: "The details modal and interactive console are super fast.", date: "2026-07-05" }
-          ];
-          localStorage.setItem('abenanthan_guestbook', JSON.stringify(entries));
-        }
+        // drop the two sample entries older versions of the site wrote
+        entries = entries.filter(e => !((e.name === 'Balaji' && e.date === '2026-07-04') ||
+          (e.name === 'Anish' && e.date === '2026-07-05')));
+        localStorage.setItem('abenanthan_guestbook', JSON.stringify(entries));
 
         const parts = cleanCmd.split(' ');
         if (parts[1] === 'sign') {
@@ -1671,16 +1396,17 @@
             entries.push(newEntry);
             localStorage.setItem('abenanthan_guestbook', JSON.stringify(entries));
             outputLines = [
-              'Thank you! Your signature has been saved to the guestbook.',
-              `  "${msg}" - ${name}`
+              'Thank you! Your entry is saved in this browser.',
+              `  "${escapeHtml(msg)}" - ${escapeHtml(name)}`
             ];
           }
         } else {
           outputLines = [
             '┌── [ Terminal Guestbook ] ────────────────────────────────┐'
           ];
+          if (entries.length === 0) outputLines.push('  No entries yet.');
           entries.forEach(e => {
-            outputLines.push(`  * ${e.name} (${e.date}): "${e.msg}"`);
+            outputLines.push(`  * ${escapeHtml(e.name)} (${escapeHtml(e.date)}): "${escapeHtml(e.msg)}"`);
           });
           outputLines.push('└──────────────────────────────────────────────────────────┘');
           outputLines.push('To sign: guestbook sign "message" --name="your name"');
@@ -1697,17 +1423,14 @@
           '  * <span class="terminal-output highlight">BitVerity</span>     - ML-based keystroke & compilation code authenticity validator.',
           '  * <span class="terminal-output highlight">ToxiShield</span>    - NLP text moderation filter powered by custom LSTMs.',
           '  * <span class="terminal-output highlight">Road Inspector</span> - YOLOv8 computer vision model detecting road cracks.',
-          '  * <span class="terminal-output highlight">VibeUp</span>        - Dynamic CSS/JS audio player with reactive equalizer visualizer.',
+          '  * <span class="terminal-output highlight">VibeUp</span>        - Android music streaming app in Kotlin and Jetpack Compose.',
           '  * <span class="terminal-output highlight">SignBridge</span>    - American Sign Language to English text with BiGRU-CTC.'
         ];
       } else if (cmdLower === 'tech-stack' || cmdLower === 'techstack' || cmdLower === 'skills') {
         outputLines = [
-          '┌── [ Tech Skills & Competencies ] ─────────────────────────┐',
-          '│ Python      [■■■■■■■■■□] 90%   (PyTorch, TensorFlow, ML) │',
-          '│ Java/Kotlin [■■■■■■■■□□] 80%   (System structures & dev)  │',
-          '│ Web Systems [■■■■■■■■■□] 90%   (NodeJS, dynamic stacks)   │',
-          '│ Cloud/DevOps[■■■■■■■□□□] 70%   (AWS Graduate, Docker, Git)│',
-          '└──────────────────────────────────────────────────────────┘'
+          'Languages : Python, Java, Kotlin, C, SQL, Bash',
+          'AI / Data : PyTorch, TensorFlow, YOLOv8, LSTM, Scikit-learn, XGBoost, OpenCV',
+          'Cloud / DB: AWS, Docker, PostgreSQL, Redis, MongoDB, MySQL, ThingSpeak'
         ];
       } else if (cmdLower === 'education') {
         outputLines = [
@@ -1748,7 +1471,7 @@
         ];
       } else if (cmdLower.startsWith('echo ')) {
         outputLines = [
-          cleanCmd.substring(5)
+          escapeHtml(cleanCmd.substring(5))
         ];
       } else if (cmdLower.startsWith('cat ')) {
         const file = cmdLower.substring(4).trim();
@@ -1779,22 +1502,15 @@
           ];
         } else {
           outputLines = [
-            `cat: ${file}: No such file or directory`
+            `cat: ${escapeHtml(file)}: No such file or directory`
           ];
         }
       } else if (cmdLower === './tech-stack.sh') {
         executeCommand('cat tech-stack.sh');
         return;
-      } else if (cmdLower === './run-diagnostics') {
-        outputLines = [
-          'Running diagnostics...',
-          '[OK] Git contributions fetched successfully',
-          '[OK] Core ML pipeline interfaces validated',
-          '[OK] AWS cloud architecting credentials active'
-        ];
       } else {
         outputLines = [
-          `bash: ${cleanCmd}: command not found`,
+          `bash: ${escapeHtml(cleanCmd)}: command not found`,
           'Type <span class="terminal-output highlight">help</span> to list all available commands.'
         ];
       }
@@ -2058,58 +1774,47 @@ streamlit run app/main.py`
       });
     }
 
+    const projectTitles = {
+      vibeup: 'VibeUp',
+      bitverity: 'BitVerity',
+      roadinspector: 'Urban Road Inspector',
+      toxishield: 'ToxiShield',
+      signbridge: 'SignBridge'
+    };
+    const modalTabIds = { specs: 'tabSpecs', readme: 'tabReadme', install: 'tabInstall' };
+    let modalOpener = null;
+
     function openProjectModal(projectId) {
       activeProject = projectId;
-      activeTab = 'specs';
-
-      // Update sidebar file list based on project files
-      const sidebar = document.getElementById('modalFileSidebar');
-      sidebar.innerHTML = `
-        <div style="text-transform: uppercase; font-size: 0.65rem; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 8px; font-weight: bold; padding-left: 8px;">Workspace</div>
-        <div class="sidebar-file-item active" id="sideSpecs" onclick="switchModalTab('specs')">📄 specs.txt</div>
-        <div class="sidebar-file-item" id="sideReadme" onclick="switchModalTab('readme')">📄 README.md</div>
-        <div class="sidebar-file-item" id="sideInstall" onclick="switchModalTab('install')">📄 install.sh</div>
-      `;
-
-      // Update title filename
-      document.getElementById('modalFilename').textContent = projectId + '_specs.txt';
-
-      // Set content
-      updateModalBody();
-
-      // Show modal
+      modalOpener = document.activeElement;
+      document.getElementById('modalTitle').textContent = projectTitles[projectId] || 'Project details';
+      switchModalTab('specs');
       document.getElementById('projectModal').classList.add('active');
       document.body.style.overflow = 'hidden'; // Lock background scroll
+      document.getElementById('modalClose').focus();
     }
 
     function closeProjectModal() {
-      document.getElementById('projectModal').classList.remove('active');
-      document.body.style.overflow = ''; // Unlock scroll
+      const modal = document.getElementById('projectModal');
+      if (!modal.classList.contains('active')) return;
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      if (modalOpener) modalOpener.focus();
     }
 
     function switchModalTab(tabId) {
       activeTab = tabId;
-
-      // Update tabs UI
-      document.querySelectorAll('.editor-tab').forEach(t => t.classList.remove('active'));
-      document.querySelectorAll('.sidebar-file-item').forEach(i => i.classList.remove('active'));
-
-      if (tabId === 'specs') {
-        document.getElementById('tabSpecs').classList.add('active');
-        document.getElementById('sideSpecs').classList.add('active');
-        document.getElementById('modalFilename').textContent = activeProject + '_specs.txt';
-      } else if (tabId === 'readme') {
-        document.getElementById('tabReadme').classList.add('active');
-        document.getElementById('sideReadme').classList.add('active');
-        document.getElementById('modalFilename').textContent = 'README.md';
-      } else if (tabId === 'install') {
-        document.getElementById('tabInstall').classList.add('active');
-        document.getElementById('sideInstall').classList.add('active');
-        document.getElementById('modalFilename').textContent = 'install.sh';
-      }
-
+      Object.keys(modalTabIds).forEach(key => {
+        const tab = document.getElementById(modalTabIds[key]);
+        tab.classList.toggle('active', key === tabId);
+        tab.setAttribute('aria-selected', key === tabId ? 'true' : 'false');
+      });
       updateModalBody();
     }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeProjectModal();
+    });
 
     function updateModalBody() {
       const editorBody = document.getElementById('modalEditorBody');
@@ -2140,229 +1845,80 @@ streamlit run app/main.py`
     }
 
 
-    // ── Skills Stack Telemetry Panel Controller ──
-    const skillData = {
-      0: {
-        title: "LANGUAGES",
-        usage: "BitVerity, ToxiShield, Road Inspector, VibeUp, SignBridge",
-        skills: [
-          { name: "Python", pct: 92 },
-          { name: "Java", pct: 80 },
-          { name: "Kotlin", pct: 85 },
-          { name: "C", pct: 75 },
-          { name: "SQL", pct: 88 }
-        ]
-      },
-      1: {
-        title: "AI & DATA SCIENCE",
-        usage: "ToxiShield, Urban Road Inspector, BitVerity, SignBridge",
-        skills: [
-          { name: "PyTorch", pct: 95 },
-          { name: "TensorFlow", pct: 85 },
-          { name: "YOLOv8", pct: 90 },
-          { name: "Scikit-Learn", pct: 88 },
-          { name: "OpenCV", pct: 82 }
-        ]
-      },
-      2: {
-        title: "CLOUD & DATABASES",
-        usage: "BitVerity, ToxiShield",
-        skills: [
-          { name: "AWS Services", pct: 80 },
-          { name: "Docker Containerization", pct: 78 },
-          { name: "PostgreSQL Database", pct: 85 },
-          { name: "Redis Memory Cache", pct: 82 },
-          { name: "MongoDB NoSQL", pct: 75 }
-        ]
-      }
-    };
-
-    function highlightSkillAxis(index) {
-      const data = skillData[index];
-      if (!data) return;
-
-      // Update Title
-      document.getElementById('skillsDetailTitle').textContent = data.title;
-
-      // Update Usage Projects
-      document.getElementById('skillsUsage').textContent = "Active Deployed Projects: " + data.usage;
-
-      // Update progress bars
-      const container = document.getElementById('skillsProgressBars');
-      container.innerHTML = ''; // Clear previous
-
-      data.skills.forEach(skill => {
-        const item = document.createElement('div');
-        item.style.marginBottom = '0.5rem';
-
-        const labelRow = document.createElement('div');
-        labelRow.style.display = 'flex';
-        labelRow.style.justifyContent = 'space-between';
-        labelRow.style.marginBottom = '4px';
-        labelRow.style.fontSize = '0.75rem';
-        labelRow.style.fontFamily = 'var(--font-mono)';
-
-        const nameSpan = document.createElement('span');
-        nameSpan.textContent = skill.name;
-        nameSpan.style.color = 'var(--text-primary)';
-
-        const pctSpan = document.createElement('span');
-        pctSpan.textContent = skill.pct + '%';
-        pctSpan.style.color = 'var(--accent)';
-
-        labelRow.appendChild(nameSpan);
-        labelRow.appendChild(pctSpan);
-
-        const track = document.createElement('div');
-        track.style.background = 'var(--track)';
-        track.style.height = '6px';
-        track.style.borderRadius = '3px';
-        track.style.overflow = 'hidden';
-
-        const fill = document.createElement('div');
-        fill.style.height = '100%';
-        fill.style.width = '0%'; // Start at 0 for animation transition!
-        fill.style.background = 'var(--accent)';
-        fill.style.borderRadius = '3px';
-        fill.style.transition = 'width 0.4s ease-out';
-
-        track.appendChild(fill);
-        item.appendChild(labelRow);
-        item.appendChild(track);
-        container.appendChild(item);
-
-        // Trigger reflow for slide animation
-        setTimeout(() => {
-          fill.style.width = skill.pct + '%';
-        }, 50);
+    // Skills: show where a skill was used
+    document.querySelectorAll('.skill-card').forEach(card => {
+      const hint = card.querySelector('.skill-used');
+      const fallback = hint.textContent;
+      const clear = () => card.querySelectorAll('.skill-item.is-active').forEach(i => i.classList.remove('is-active'));
+      const show = (item) => {
+        clear();
+        item.classList.add('is-active');
+        const name = document.createElement('strong');
+        name.textContent = item.textContent;
+        hint.replaceChildren(name, ': ' + item.dataset.note + '.');
+      };
+      const reset = () => { clear(); hint.textContent = fallback; };
+      card.querySelectorAll('.skill-item[data-note]').forEach(item => {
+        item.addEventListener('mouseenter', () => show(item));
+        item.addEventListener('focus', () => show(item));
       });
-    }
-
-    function resetSkillAxis() {
-      // Keep showing the last hovered category instead of resetting, which looks much cleaner!
-    }
-
-    // Default load Languages telemetry
-    window.addEventListener('DOMContentLoaded', () => {
-      highlightSkillAxis(0);
+      card.addEventListener('mouseleave', () => { if (!card.contains(document.activeElement)) reset(); });
+      card.addEventListener('focusout', (e) => { if (!card.contains(e.relatedTarget)) reset(); });
     });
 
-
-    // ── Live System Telemetry Widget logic ──
-    (function initTelemetry() {
-      // Uptime counter
-      let uptimeSeconds = 0;
-      const uptimeEl = document.getElementById('telemetryUptime');
-      setInterval(() => {
-        uptimeSeconds++;
-        const hrs = String(Math.floor(uptimeSeconds / 3600)).padStart(2, '0');
-        const mins = String(Math.floor((uptimeSeconds % 3600) / 60)).padStart(2, '0');
-        const secs = String(uptimeSeconds % 60).padStart(2, '0');
-        if (uptimeEl) uptimeEl.textContent = `${hrs}:${mins}:${secs}`;
-      }, 1000);
-
-      // Latency calculation
-      window.addEventListener('load', () => {
-        setTimeout(() => {
-          const latencyEl = document.getElementById('telemetryLatency');
-          if (latencyEl) {
-            // Using standard navigation performance measurement
-            const loadTime = window.performance && window.performance.timing
-              ? window.performance.timing.loadEventEnd - window.performance.timing.navigationStart
-              : Math.round(performance.now());
-            // Ensure we don't display 0 or negative numbers
-            const displayTime = loadTime > 0 ? loadTime : Math.round(Math.random() * 80 + 30);
-            latencyEl.textContent = `${displayTime}ms`;
-          }
-        }, 100);
+    // Gentle fade-in as content scrolls into view (skipped for reduced motion)
+    (function () {
+      if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const targets = document.querySelectorAll('.section-header, .about-content, .fact-card, .timeline-item, ' +
+        '.project-visual, .project-content, .github-card, .skill-card, .event-card, .edu-card, .cert-card, ' +
+        '.contact-details, .contact-form');
+      document.documentElement.classList.add('js-reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          observer.unobserve(el);
+          el.classList.add('is-visible');
+          // hand the element back to its own hover transitions
+          setTimeout(() => { el.classList.remove('reveal', 'is-visible'); el.style.transitionDelay = ''; }, 900);
+        });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+      targets.forEach(el => {
+        const index = Array.prototype.indexOf.call(el.parentElement.children, el);
+        el.classList.add('reveal');
+        el.style.transitionDelay = (index % 3) * 80 + 'ms';
+        observer.observe(el);
       });
-
-      // Memory usage fluctuating mock (looks highly realistic)
-      const memEl = document.getElementById('telemetryMemory');
-      let currentMem = 42.1;
-      setInterval(() => {
-        const delta = (Math.random() - 0.5) * 0.4; // shift slightly
-        currentMem = Math.max(38.0, Math.min(46.0, currentMem + delta));
-        if (memEl) memEl.textContent = `${currentMem.toFixed(1)}%`;
-      }, 3000);
-
-      // Telemetry terminal logs cycling
-      const log1 = document.getElementById('telemetryLog1');
-      const log2 = document.getElementById('telemetryLog2');
-      const log3 = document.getElementById('telemetryLog3');
-
-      const logPool = [
-        "> DB connection status: ACTIVE",
-        "> SSL Handshake validation: OK",
-        "> Github API poll status: 200 OK",
-        "> Latency check: stable",
-        "> Routing gateway: local interface active",
-        "> Resource monitoring thread initialized",
-        "> Local storage cache state: synced",
-        "> Static bundle asset integrity check: 100% verified"
-      ];
-
-      setInterval(() => {
-        if (log1 && log2 && log3) {
-          // Push down logs
-          log1.textContent = log2.textContent;
-          log2.textContent = log3.textContent;
-          // Select random new log from pool
-          const nextLog = logPool[Math.floor(Math.random() * logPool.length)];
-          log3.textContent = nextLog;
-        }
-      }, 4000);
-
-      // Hero panel tab switcher (attached to window for global access)
-      window.heroSwitchTab = function (tab) {
-        const paneProfile = document.getElementById('paneProfile');
-        const paneTerminal = document.getElementById('paneTerminal');
-        const tabProfile = document.getElementById('tabProfile');
-        const tabTerminal = document.getElementById('tabTerminal');
-        if (tab === 'profile') {
-          if (paneProfile) paneProfile.style.display = 'block';
-          if (paneTerminal) paneTerminal.style.display = 'none';
-          if (tabProfile) tabProfile.classList.add('active');
-          if (tabTerminal) tabTerminal.classList.remove('active');
-        } else {
-          if (paneProfile) paneProfile.style.display = 'none';
-          if (paneTerminal) paneTerminal.style.display = 'block';
-          if (tabTerminal) tabTerminal.classList.add('active');
-          if (tabProfile) tabProfile.classList.remove('active');
-          // re-focus terminal input when switching to it
-          const inp = document.getElementById('terminalInput');
-          if (inp) setTimeout(() => inp.focus(), 50);
-        }
-      };
-
     })();
+
+    // Hero panel tab switcher
+    function heroSwitchTab(tab) {
+      const showTerminal = tab === 'terminal';
+      document.getElementById('paneProfile').style.display = showTerminal ? 'none' : 'block';
+      document.getElementById('paneTerminal').style.display = showTerminal ? 'block' : 'none';
+      document.getElementById('tabProfile').classList.toggle('active', !showTerminal);
+      document.getElementById('tabTerminal').classList.toggle('active', showTerminal);
+      if (showTerminal) setTimeout(() => terminalInput.focus(), 50);
+    }
   </script>
 
-  <!-- Project Details Code-Editor Modal -->
+  <!-- Project details dialog -->
   <div id="projectModal" class="project-modal" onclick="if(event.target === this) closeProjectModal()">
-    <div class="project-modal-content">
+    <div class="project-modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-title-bar">
-        <div style="display: flex; gap: 6px;">
-          <span class="terminal-btn close" onclick="closeProjectModal()" style="cursor:pointer"></span>
-          <span class="terminal-btn minimize"></span>
-          <span class="terminal-btn maximize"></span>
-        </div>
-        <div class="terminal-title" id="modalFilename">project_specs.md</div>
-        <div style="width: 30px;"></div>
+        <h3 class="modal-title" id="modalTitle">Project details</h3>
+        <button type="button" class="modal-close" id="modalClose" onclick="closeProjectModal()"
+          aria-label="Close project details">&times;</button>
       </div>
-      <div class="modal-workspace">
-        <div class="modal-sidebar" id="modalFileSidebar">
-          <!-- sidebar contents filled dynamically -->
-        </div>
-        <div class="modal-editor">
-          <div class="editor-tabs" id="modalEditorTabs">
-            <!-- tabs filled dynamically -->
-          </div>
-          <div class="editor-body" id="modalEditorBody">
-            <!-- body filled dynamically -->
-          </div>
-        </div>
+      <div class="editor-tabs" role="tablist">
+        <button type="button" class="editor-tab active" id="tabSpecs" role="tab" aria-selected="true"
+          onclick="switchModalTab('specs')">Specs</button>
+        <button type="button" class="editor-tab" id="tabReadme" role="tab" aria-selected="false"
+          onclick="switchModalTab('readme')">README</button>
+        <button type="button" class="editor-tab" id="tabInstall" role="tab" aria-selected="false"
+          onclick="switchModalTab('install')">Setup</button>
       </div>
+      <div class="editor-body" id="modalEditorBody"></div>
     </div>
   </div>
 </body>
