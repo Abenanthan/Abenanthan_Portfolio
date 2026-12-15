@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=2.3">
+  <link rel="stylesheet" href="styles.css?v=2.4">
   <link rel="icon" href="favicon2.svg">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#131312">
@@ -220,54 +220,39 @@
           points, aiming to build scalable cloud architectures and modular applications.
         </p>
       </div>
-      <div class="quick-facts">
-        <div class="fact-card tone-gold">
+      <div class="quick-facts focus-grid">
+        <a class="fact-card tone-violet" href="#projects" data-filter="ai">
           <div class="fact-head">
-            <span class="fact-figure">1st</span>
-            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-                <path d="M4 22h16" />
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
-              </svg></span>
+            <span class="fact-figure">AI &amp; ML</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></span>
           </div>
-          <h3 class="fact-title">Innovative Project of the Year</h3>
-          <p class="fact-desc">Institution Innovation Council award, after 1st place in a design thinking contest.</p>
-        </div>
-        <div class="fact-card tone-blue">
+          <p class="fact-desc">Vision, NLP and sign-language models built with PyTorch and TensorFlow.</p>
+          <span class="fact-link">AI projects &rarr;</span>
+        </a>
+        <a class="fact-card tone-green" href="#projects" data-filter="android">
           <div class="fact-head">
-            <span class="fact-figure">Finalist</span>
-            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
-                <circle cx="12" cy="8" r="6" />
-                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-              </svg></span>
+            <span class="fact-figure">Android</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
           </div>
-          <h3 class="fact-title">National Level Hackathon</h3>
-          <p class="fact-desc">SVCE, presenting an AI-powered product recommendation system.</p>
-        </div>
-        <div class="fact-card tone-orange">
+          <p class="fact-desc">Kotlin and Jetpack Compose apps, like the VibeUp music player.</p>
+          <span class="fact-link">Android projects &rarr;</span>
+        </a>
+        <a class="fact-card tone-orange" href="#projects" data-filter="system">
           <div class="fact-head">
-            <span class="fact-figure">60 h</span>
-            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
-                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
-              </svg></span>
+            <span class="fact-figure">Backend</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/></svg></span>
           </div>
-          <h3 class="fact-title">AWS Academy Graduate</h3>
-          <p class="fact-desc">Completed the 60-hour Cloud Architecting curriculum.</p>
-        </div>
-        <div class="fact-card tone-green">
+          <p class="fact-desc">Node.js and FastAPI services with PostgreSQL, Redis and Docker.</p>
+          <span class="fact-link">Backend projects &rarr;</span>
+        </a>
+        <a class="fact-card tone-blue" href="#experience">
           <div class="fact-head">
-            <span class="fact-figure">97%</span>
-            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
-                <path d="M3 3v18h18" />
-                <path d="m19 9-5 5-4-4-3 3" />
-              </svg></span>
+            <span class="fact-figure">IoT &amp; Cloud</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span>
           </div>
-          <h3 class="fact-title">NLP accuracy</h3>
-          <p class="fact-desc">Multiclass toxicity moderation in ToxiShield.</p>
-        </div>
+          <p class="fact-desc">Raspberry Pi telemetry on ThingSpeak, and AWS cloud architecture.</p>
+          <span class="fact-link">Experience &rarr;</span>
+        </a>
       </div>
     </div>
   </section>
@@ -890,9 +875,54 @@
       <h2 class="section-title">Events &amp; Networking</h2>
     </div>
 
+    <h3 class="subsection-title">Hackathons &amp; Milestones</h3>
+    <div class="quick-facts milestones-grid">
+      <a class="fact-card tone-gold" href="#event-design-thinking">
+        <div class="fact-head">
+          <span class="fact-figure">1st</span>
+          <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+        </div>
+        <h3 class="fact-title">Innovative Project of the Year</h3>
+        <p class="fact-meta">Institution&rsquo;s Innovation Council, REC &middot; 2026</p>
+        <p class="fact-desc">Design Thinking &amp; Innovation contest, with BitVerity.</p>
+        <span class="fact-link">See the event &rarr;</span>
+      </a>
+      <a class="fact-card tone-gold" href="#event-kuttykoncepts">
+        <div class="fact-head">
+          <span class="fact-figure">1st</span>
+          <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+        </div>
+        <h3 class="fact-title">KuttyKoncepts AI Competition</h3>
+        <p class="fact-meta">Rajalakshmi Engineering College &middot; 2026</p>
+        <p class="fact-desc">Won the competition and joined the project as an AI Intern.</p>
+        <span class="fact-link">See the event &rarr;</span>
+      </a>
+      <a class="fact-card tone-silver" href="#event-technova">
+        <div class="fact-head">
+          <span class="fact-figure">Runner-up</span>
+          <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+        </div>
+        <h3 class="fact-title">TechNova 2026</h3>
+        <p class="fact-meta">Problem statement PS-41</p>
+        <p class="fact-desc">SignBridge, a sign-language-to-text prototype built with my team.</p>
+        <span class="fact-link">See the event &rarr;</span>
+      </a>
+      <a class="fact-card tone-bronze" href="#event-svce">
+        <div class="fact-head">
+          <span class="fact-figure">Finalist</span>
+          <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+        </div>
+        <h3 class="fact-title">SVCE National Makeathon</h3>
+        <p class="fact-meta">With RACE, IETE-SF and ECEA &middot; 2026</p>
+        <p class="fact-desc">Presented Verdiqt, an AI product recommendation app.</p>
+        <span class="fact-link">See the event &rarr;</span>
+      </a>
+    </div>
+
+    <h3 class="subsection-title">All events</h3>
     <div class="events-grid">
       <!-- Design Thinking Contest -->
-      <article class="event-card">
+      <article class="event-card" id="event-design-thinking">
         <div class="event-media">
           <button class="event-shot event-photo" type="button">
             <img src="assets/images/events/design-thinking-1.jpg"
@@ -917,7 +947,7 @@
       </article>
 
       <!-- KuttyKoncepts -->
-      <article class="event-card">
+      <article class="event-card" id="event-kuttykoncepts">
         <div class="event-media">
           <button class="event-shot event-photo" type="button">
             <img src="assets/images/events/kuttykoncepts-1.jpg"
@@ -942,7 +972,7 @@
       </article>
 
       <!-- TechNova -->
-      <article class="event-card">
+      <article class="event-card" id="event-technova">
         <div class="event-media">
           <button class="event-shot event-photo" type="button">
             <img src="assets/images/events/technova-1.jpg" alt="With my team at TechNova 2026" width="1400"
@@ -965,7 +995,7 @@
       </article>
 
       <!-- SVCE Makeathon -->
-      <article class="event-card">
+      <article class="event-card" id="event-svce">
         <div class="event-media">
           <button class="event-shot event-photo" type="button">
             <img src="assets/images/events/verdiqt-1.jpg" alt="Building Verdiqt at the SVCE makeathon" width="1050"
@@ -2058,6 +2088,14 @@ streamlit run app/main.py`
       window.addEventListener('resize', schedule);
       update();
     })();
+
+    // About focus cards open Projects with the matching filter applied
+    document.querySelectorAll('.fact-card[data-filter]').forEach(card => {
+      card.addEventListener('click', () => {
+        const button = document.querySelector('.filter-btn[onclick*="\'' + card.dataset.filter + '\'"]');
+        if (button) filterProjects(card.dataset.filter, button);
+      });
+    });
 
     // Hero panel tab switcher
     function heroSwitchTab(tab) {

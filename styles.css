@@ -2702,6 +2702,95 @@ button {
   line-height: 1.55;
 }
 
+/* cards are links now: About opens filtered projects, milestones jump to events */
+a.fact-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+}
+
+.fact-meta {
+  margin: -0.1rem 0 0.45rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.fact-link {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--tone);
+  opacity: 0.75;
+  transition: opacity 0.25s ease;
+}
+
+.quick-facts .fact-card:hover .fact-link,
+.quick-facts .fact-card:focus-visible .fact-link {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* About: the area name is the card's headline */
+.focus-grid .fact-figure {
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+
+/* Events: hackathon results above the event cards */
+#events .subsection-title {
+  margin-bottom: 1.1rem;
+}
+
+.quick-facts.milestones-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.milestones-grid .fact-figure {
+  font-size: 1.6rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 968px) {
+  .quick-facts.milestones-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .quick-facts.milestones-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* an event reached from a milestone card lights up briefly */
+.event-card {
+  scroll-margin-top: 96px;
+}
+
+.event-card:target {
+  animation: event-spotlight 2.2s ease;
+}
+
+@keyframes event-spotlight {
+  0%,
+  45% {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .event-card:target {
+    animation: none;
+    border-color: var(--accent);
+  }
+}
+
 /* ---------- Experience: scroll-linked highlight ----------
    A rail on the left fills with the accent as the page scrolls (--progress
    is set by JS); the role nearest the reading line gets .is-current, the
@@ -3812,6 +3901,14 @@ button {
   --tone: #e3735e;
 }
 
+.tone-silver {
+  --tone: #c3cad6;
+}
+
+.tone-bronze {
+  --tone: #e3a07a;
+}
+
 /* shared stroke style for the inline line icons */
 .fact-icon svg,
 .skill-card-icon svg,
@@ -4724,6 +4821,8 @@ html[data-mode="light"] .tone-orange { --tone: #c2410c; }
 html[data-mode="light"] .tone-green { --tone: #15803d; }
 html[data-mode="light"] .tone-violet { --tone: #6d28d9; }
 html[data-mode="light"] .tone-coral { --tone: #b8432f; }
+html[data-mode="light"] .tone-silver { --tone: #4b5563; }
+html[data-mode="light"] .tone-bronze { --tone: #9a3f12; }
 
 html[data-mode="light"] .btn-github,
 html[data-mode="light"] .contact-github {
