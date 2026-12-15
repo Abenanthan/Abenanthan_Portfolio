@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=2.4">
+  <link rel="stylesheet" href="styles.css?v=2.6">
   <link rel="icon" href="favicon2.svg">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#131312">
@@ -204,23 +204,35 @@
     <div class="about-grid">
       <div class="about-content">
         <p>
-          I am a Computer Science Engineering undergraduate student at <strong>Rajalakshmi Engineering College (REC),
-            Chennai</strong> (Batch of 2024-2028). I specialize in developing end-to-end applications where machine
-          learning models run efficiently alongside structured backends.
+          I'm a Computer Science and Engineering undergraduate at <strong>Rajalakshmi Engineering College (REC),
+            Chennai</strong> (2024&ndash;2028). I am passionate about programming, primarily using
+          <strong>Java</strong> for problem-solving.
+          Solving <strong>100+ LeetCode problems</strong> has sharpened my grasp of data structures and algorithms. I
+          enjoy building end-to-end applications where machine learning models work alongside well-structured backends.
         </p>
         <p>
-          My experience includes building AI-assisted digital learning content and Moodle-based learning experiences
-          as an AI Intern at <strong>KuttyKoncepts</strong>, designing telemetry pipelines on Raspberry Pi at the
-          <strong>National Small
-            Industries Corporation (NSIC)</strong>, and crafting digital assets for cybersecurity outreach with the
-          <strong>Cyber Sentinels Club</strong>.
+          As an AI Intern at <strong>KuttyKoncepts</strong>, I build AI-assisted digital learning content and
+          Moodle-based learning experiences. I have also designed telemetry pipelines on Raspberry Pi at the
+          <strong>National Small Industries Corporation (NSIC)</strong> and created digital assets for cybersecurity
+          outreach with the <strong>Cyber Sentinels Club</strong>.
         </p>
         <p>
-          I focus on writing clean, robust code and structuring systems that solve concrete developer or user pain
-          points, aiming to build scalable cloud architectures and modular applications.
+          I focus on clean, reliable code and systems that solve real problems for developers and users, with the goal
+          of building scalable cloud architectures and modular applications.
         </p>
       </div>
       <div class="quick-facts focus-grid">
+        <a class="fact-card fact-wide tone-coral" href="#skills">
+          <div class="fact-head">
+            <span class="fact-figure">Java &amp; DSA</span>
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg></span>
+          </div>
+          <p class="fact-desc">My go-to language for data structures, algorithms and everyday problem-solving.</p>
+          <span class="fact-link">Skills &rarr;</span>
+        </a>
         <a class="fact-card tone-violet" href="#projects" data-filter="ai">
           <div class="fact-head">
             <span class="fact-figure">AI &amp; ML</span>
@@ -774,9 +786,10 @@
           </div>
         </div>
         <div class="skills-list">
+          <span class="skill-item skill-primary" tabindex="0"
+            data-note="My go-to language for data structures and algorithms, with 100+ LeetCode problems solved">Java</span>
           <span class="skill-item" tabindex="0"
             data-note="Used in ToxiShield, Urban Road Inspector, SignBridge and the NSIC IoT internship">Python</span>
-          <span class="skill-item">Java</span>
           <span class="skill-item" tabindex="0" data-note="Used in VibeUp and PACT">Kotlin</span>
           <span class="skill-item">C</span>
           <span class="skill-item" tabindex="0" data-note="Certified through SQL Essential Training (NASBA)">SQL</span>
@@ -1613,7 +1626,8 @@
         outputLines = [
           'abenanthan',
           'Computer Science Engineering student at Rajalakshmi Engineering College (REC) Chennai.',
-          'Specializing in full-stack engineering, AI/ML pipelines, and neural networks.'
+          'Specializing in full-stack engineering, AI/ML pipelines, and neural networks.',
+          'Primary language: Java, with 100+ LeetCode problems solved.'
         ];
       } else if (cmdLower === 'projects') {
         outputLines = [
@@ -1626,7 +1640,7 @@
         ];
       } else if (cmdLower === 'tech-stack' || cmdLower === 'techstack' || cmdLower === 'skills') {
         outputLines = [
-          'Languages : Python, Java, Kotlin, C, SQL, Bash',
+          'Languages : Java (primary), Python, Kotlin, C, SQL, Bash',
           'AI / Data : PyTorch, TensorFlow, YOLOv8, LSTM, Scikit-learn, XGBoost, OpenCV',
           'Cloud / DB: AWS, Docker, PostgreSQL, Redis, MongoDB, MySQL, ThingSpeak'
         ];
@@ -1689,7 +1703,7 @@
           ];
         } else if (file === 'tech-stack.sh') {
           outputLines = [
-            'Languages: Python, Java, Kotlin, C, SQL, Bash',
+            'Languages: Java (primary), Python, Kotlin, C, SQL, Bash',
             'Frameworks: PyTorch, TensorFlow, YOLOv8, Node.js',
             'Cloud/Infra: AWS, Docker, Linux Administration'
           ];

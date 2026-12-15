@@ -2733,6 +2733,11 @@ a.fact-card {
   text-underline-offset: 3px;
 }
 
+/* About: the Java card spans the full width above the 2x2 grid */
+.focus-grid .fact-card.fact-wide {
+  grid-column: 1 / -1;
+}
+
 /* About: the area name is the card's headline */
 .focus-grid .fact-figure {
   font-size: 1.45rem;
@@ -3467,6 +3472,25 @@ a.fact-card {
 
 .skill-card .skill-item[data-note] {
   cursor: help;
+}
+
+/* primary language: stronger outline and a small label */
+.skill-card .skill-item.skill-primary {
+  border-color: color-mix(in srgb, var(--tone) 55%, transparent);
+  color: var(--text-primary);
+}
+
+.skill-card .skill-item.skill-primary::after {
+  content: 'Primary';
+  margin-left: 0.5rem;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--tone) 20%, transparent);
+  color: var(--tone);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: 0.08em;
 }
 
 /* the dot marks a skill that has a "where used" note */
