@@ -2740,8 +2740,45 @@ a.fact-card {
 
 /* About: the area name is the card's headline */
 .focus-grid .fact-figure {
-  font-size: 1.45rem;
+  font-size: 1.32rem;
   line-height: 1.15;
+}
+
+/* About cards are kept compact so the column ends level with the text */
+.about-content p {
+  text-wrap: pretty;
+}
+
+.about-grid .focus-grid {
+  gap: 0.85rem;
+}
+
+.focus-grid .fact-card {
+  padding: 1rem 1.15rem 0.95rem;
+}
+
+.focus-grid .fact-head {
+  margin-bottom: 0.4rem;
+}
+
+.focus-grid .fact-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.focus-grid .fact-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.focus-grid .fact-desc {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.focus-grid .fact-link {
+  padding-top: 0.55rem;
+  font-size: 0.8rem;
 }
 
 /* Events: hackathon results above the event cards */
