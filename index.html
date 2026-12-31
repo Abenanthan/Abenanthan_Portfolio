@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=3.3">
+  <link rel="stylesheet" href="styles.css?v=3.5">
   <link rel="icon" href="favicon2.svg">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#131312">
@@ -31,6 +31,8 @@
 
 <body>
   <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
 
   <!-- NAVIGATION -->
   <header class="header" id="header">
@@ -2168,6 +2170,46 @@ streamlit run app/main.py`
         if (!queued) { queued = true; requestAnimationFrame(paint); }
       }, { passive: true });
       document.documentElement.addEventListener('mouseleave', () => glow.classList.remove('is-on'));
+    })();
+
+    // Custom cursor: an accent dot with a ring that trails it (mouse only)
+    (function () {
+      const dot = document.querySelector('.cursor-dot');
+      const ring = document.querySelector('.cursor-ring');
+      if (!dot || !ring || !matchMedia('(pointer: fine)').matches) return;
+      const root = document.documentElement;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const clickable = 'a, button, [role="tab"], label, summary, select, .skill-item[data-note], .event-shot';
+      const typing = 'input, textarea, [contenteditable="true"]';
+      let x = -100, y = -100, rx = -100, ry = -100, running = false;
+
+      root.classList.add('has-custom-cursor');
+
+      function frame() {
+        // the ring eases toward the pointer; with reduced motion it simply follows
+        rx += (x - rx) * (still ? 1 : 0.2);
+        ry += (y - ry) * (still ? 1 : 0.2);
+        dot.style.transform = `translate(${x}px, ${y}px)`;
+        ring.style.transform = `translate(${rx}px, ${ry}px)`;
+        if (Math.abs(x - rx) > 0.1 || Math.abs(y - ry) > 0.1) requestAnimationFrame(frame);
+        else running = false;
+      }
+
+      document.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        x = e.clientX; y = e.clientY;
+        root.classList.add('cursor-visible');
+        if (!running) { running = true; requestAnimationFrame(frame); }
+      }, { passive: true });
+
+      document.addEventListener('pointerover', (e) => {
+        const el = e.target instanceof Element ? e.target : null;
+        root.classList.toggle('cursor-hover', !!(el && el.closest(clickable)));
+        root.classList.toggle('cursor-typing', !!(el && el.closest(typing)));
+      });
+      document.addEventListener('pointerdown', () => root.classList.add('cursor-down'));
+      document.addEventListener('pointerup', () => root.classList.remove('cursor-down'));
+      root.addEventListener('mouseleave', () => root.classList.remove('cursor-visible'));
     })();
 
     // Hero panel tab switcher

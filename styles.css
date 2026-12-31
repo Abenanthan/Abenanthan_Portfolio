@@ -5059,3 +5059,87 @@ html[data-mode="light"] {
 .cursor-glow.is-on {
   opacity: 1;
 }
+
+/* ---------- Custom cursor ----------
+   JS adds .has-custom-cursor only for a mouse. Text fields keep the
+   normal text cursor (.cursor-typing hides the custom one there). */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3000;
+  pointer-events: none;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: var(--accent);
+}
+
+.cursor-ring {
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  transition: width 0.25s ease, height 0.25s ease, margin 0.25s ease, background-color 0.25s ease,
+    border-color 0.25s ease, opacity 0.25s ease;
+}
+
+.has-custom-cursor,
+.has-custom-cursor * {
+  cursor: none !important;
+}
+
+.has-custom-cursor input,
+.has-custom-cursor textarea,
+.has-custom-cursor [contenteditable="true"] {
+  cursor: text !important;
+}
+
+.has-custom-cursor.cursor-visible .cursor-dot,
+.has-custom-cursor.cursor-visible .cursor-ring {
+  opacity: 1;
+}
+
+/* over something clickable: the ring opens up and fills softly */
+.has-custom-cursor.cursor-hover .cursor-ring {
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-color: var(--accent);
+}
+
+.has-custom-cursor.cursor-hover .cursor-dot {
+  opacity: 0;
+}
+
+.has-custom-cursor.cursor-down .cursor-ring {
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+}
+
+/* typing: hand back to the normal text cursor */
+.has-custom-cursor.cursor-typing .cursor-dot,
+.has-custom-cursor.cursor-typing .cursor-ring {
+  opacity: 0;
+}
+
+/* the photo viewer opens in the browser's top layer, above the custom
+   cursor, so it uses the normal pointer while open */
+.has-custom-cursor dialog[open],
+.has-custom-cursor dialog[open] *,
+.has-custom-cursor dialog[open]::backdrop {
+  cursor: auto !important;
+}
+
+.has-custom-cursor dialog[open] button {
+  cursor: pointer !important;
+}
